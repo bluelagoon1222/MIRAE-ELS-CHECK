@@ -15530,5 +15530,105 @@
  "KR6MD00086K1": {
   "reason": "redeemed:confirmed",
   "date": "2026-06-01"
+ },
+ "KR6MD0005727": {
+  "reason": "matured",
+  "date": "2026-11-30"
+ },
+ "KR6MD00072N5": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-09-05"
+ },
+ "KR6MD0008BR2": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008BS0": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008DS6": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0007HG4": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-28"
+ },
+ "KR6MD0007HL4": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-28"
+ },
+ "KR6MD0008BT8": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008BV4": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008BW2": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008BX0": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008BY8": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008BZ5": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C02": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C10": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C28": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C36": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C44": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C85": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008C93": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008CA6": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008CB4": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008CC2": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008CD0": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-10-30"
+ },
+ "KR6MD0008H98": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-09-04"
  }
 }
