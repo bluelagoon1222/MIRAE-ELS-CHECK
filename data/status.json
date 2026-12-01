@@ -1,23 +1,23 @@
 {
- "generated": "2026-11-30 12:41",
- "elapsed_sec": 190.4,
- "cached_products": 788,
- "excluded": 3908,
- "redeemed_list": 2172,
+ "generated": "2026-12-01 20:08",
+ "elapsed_sec": 184.8,
+ "cached_products": 787,
+ "excluded": 3909,
+ "redeemed_list": 2173,
  "redeemed_source_ok": false,
- "hidden_estimated": 283,
+ "hidden_estimated": 282,
  "active": 505,
  "probes": 150,
  "new": 0,
  "counts": {
   "nodata": 42,
-  "redeemed": 88,
-  "pass": 159,
-  "risk": 193,
+  "redeemed": 95,
+  "pass": 229,
   "noschedule": 1,
   "redeemed_confirmed": 3,
-  "defer": 16,
+  "defer": 22,
   "matured": 1,
+  "risk": 110,
   "ki": 2
  },
  "nodata_reasons": {
@@ -25,119 +25,119 @@
  },
  "prices": {
   "^STOXX50E": {
-   "rows": 1761,
-   "first": "2019-11-27",
-   "last": "2026-11-27"
+   "rows": 1759,
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "^KS200": {
-   "rows": 1999,
-   "first": "2018-10-08",
-   "last": "2026-11-27"
+   "rows": 2000,
+   "first": "2018-10-10",
+   "last": "2026-12-01"
   },
   "^GSPC": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "000300.SS": {
    "rows": 1,
-   "first": "2026-11-30",
-   "last": "2026-11-30"
+   "first": "2026-12-01",
+   "last": "2026-12-01"
   },
   "^HSCE": {
-   "rows": 1721,
+   "rows": 1722,
    "first": "2019-12-02",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "^N225": {
-   "rows": 1705,
+   "rows": 1707,
    "first": "2019-12-02",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "AMD": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "SBUX": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "PYPL": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "NVDA": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "005490.KS": {
-   "rows": 1999,
-   "first": "2018-10-08",
-   "last": "2026-11-27"
+   "rows": 2000,
+   "first": "2018-10-10",
+   "last": "2026-12-01"
   },
   "INTC": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "005930.KS": {
-   "rows": 1999,
-   "first": "2018-10-08",
-   "last": "2026-11-27"
+   "rows": 2000,
+   "first": "2018-10-10",
+   "last": "2026-12-01"
   },
   "066570.KS": {
-   "rows": 1999,
-   "first": "2018-10-08",
-   "last": "2026-11-27"
+   "rows": 2000,
+   "first": "2018-10-10",
+   "last": "2026-12-01"
   },
   "TSLA": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "000660.KS": {
-   "rows": 1999,
-   "first": "2018-10-08",
-   "last": "2026-11-27"
+   "rows": 2000,
+   "first": "2018-10-10",
+   "last": "2026-12-01"
   },
   "AVGO": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "META": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "PLTR": {
-   "rows": 1548,
+   "rows": 1549,
    "first": "2020-09-30",
-   "last": "2026-11-27"
+   "last": "2026-11-30"
   },
   "005380.KS": {
-   "rows": 1999,
-   "first": "2018-10-08",
-   "last": "2026-11-27"
+   "rows": 2000,
+   "first": "2018-10-10",
+   "last": "2026-12-01"
   },
   "LLY": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "MU": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   },
   "AMAT": {
    "rows": 1758,
-   "first": "2019-11-29",
-   "last": "2026-11-27"
+   "first": "2019-12-02",
+   "last": "2026-11-30"
   }
  },
  "parse_missing": {
@@ -146,22 +146,22 @@
   "evals": 0
  },
  "redeemed_debug": [
-  "[12:38:37] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
-  "[12:38:39] [redeemed] page1 rows=0 html_len=545",
-  "[12:38:41] [redeemed] GET variant rows=0",
-  "[12:38:41] [redeemed] total redeemed entries found=0 ok=False"
+  "[20:05:33] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
+  "[20:05:35] [redeemed] page1 rows=0 html_len=545",
+  "[20:05:37] [redeemed] GET variant rows=0",
+  "[20:05:37] [redeemed] total redeemed entries found=0 ok=False"
  ],
  "ksd": {
   "enabled": true,
-  "red_checked": 8,
-  "red_found": 2,
+  "red_checked": 22,
+  "red_found": 1,
   "cond_tried": 0,
   "cond_filled": 0,
   "cond_remaining": 0,
   "usage": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "ops": {
-    "getErlyRedELSInfo": 8
+    "getErlyRedELSInfo": 22
    }
   },
   "endpoint": "https://apis.data.go.kr/B552481/DerivesSvc"
@@ -170,67 +170,95 @@
   "enabled": true,
   "products": 27,
   "counts": {
-   "defer": 14,
+   "defer": 13,
    "redeemed": 3,
-   "risk": 8,
-   "pass": 2
+   "risk": 4,
+   "pass": 7
   }
  },
  "ksd_log": [
-  "[12:41:26] [ksd] getErlyRedELSInfo KR6MD0008WP2 resultCode=3 NODATA_ERROR",
-  "[12:41:27] [ksd] getErlyRedELSInfo KR6MD0008VJ7 resultCode=3 NODATA_ERROR",
-  "[12:41:28] [ksd] getErlyRedELSInfo KR6MD0008VH1 resultCode=3 NODATA_ERROR",
-  "[12:41:30] [ksd] getErlyRedELSInfo KR6MD0008VF5 resultCode=3 NODATA_ERROR",
-  "[12:41:31] [ksd] getErlyRedELSInfo KR6MD0008VE8 resultCode=3 NODATA_ERROR",
-  "[12:41:32] [ksd] getErlyRedELSInfo KR6MD0008V82 resultCode=3 NODATA_ERROR",
-  "[12:41:32] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc"
+  "[20:08:09] [ksd] getErlyRedELSInfo KR6MD0008G99 resultCode=3 NODATA_ERROR",
+  "[20:08:10] [ksd] getErlyRedELSInfo KR6MD0008G81 resultCode=3 NODATA_ERROR",
+  "[20:08:11] [ksd] getErlyRedELSInfo KR6MD0008G73 resultCode=3 NODATA_ERROR",
+  "[20:08:12] [ksd] getErlyRedELSInfo KR6MD0008G65 resultCode=3 NODATA_ERROR",
+  "[20:08:12] [ksd] getErlyRedELSInfo KR6MD0008G57 resultCode=3 NODATA_ERROR",
+  "[20:08:14] [ksd] getErlyRedELSInfo KR6MD0008G40 resultCode=3 NODATA_ERROR",
+  "[20:08:14] [ksd] getErlyRedELSInfo KR6MD0008G32 resultCode=3 NODATA_ERROR",
+  "[20:08:15] [ksd] getErlyRedELSInfo KR6MD0008G24 resultCode=3 NODATA_ERROR",
+  "[20:08:16] [ksd] getErlyRedELSInfo KR6MD0008G16 resultCode=3 NODATA_ERROR",
+  "[20:08:16] [ksd] getErlyRedELSInfo KR6MD0008G08 resultCode=3 NODATA_ERROR",
+  "[20:08:17] [ksd] getErlyRedELSInfo KR6MD0008FZ6 resultCode=3 NODATA_ERROR",
+  "[20:08:18] [ksd] getErlyRedELSInfo KR6MD0008FY9 resultCode=3 NODATA_ERROR",
+  "[20:08:19] [ksd] getErlyRedELSInfo KR6MD0008FX1 resultCode=3 NODATA_ERROR",
+  "[20:08:19] [ksd] getErlyRedELSInfo KR6MD0008FW3 resultCode=3 NODATA_ERROR",
+  "[20:08:20] [ksd] getErlyRedELSInfo KR6MD0008FV5 resultCode=3 NODATA_ERROR",
+  "[20:08:21] [ksd] getErlyRedELSInfo KR6MD0008FT9 resultCode=3 NODATA_ERROR",
+  "[20:08:22] [ksd] getErlyRedELSInfo KR6MD0008FS1 resultCode=3 NODATA_ERROR",
+  "[20:08:23] [ksd] getErlyRedELSInfo KR6MD0007NL2 resultCode=3 NODATA_ERROR",
+  "[20:08:23] [ksd] getErlyRedELSInfo KR6MD00073P8 resultCode=3 NODATA_ERROR",
+  "[20:08:24] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc"
  ],
  "price_debug": [
-  "[12:41:34] yahoo ^KS200: 1 rows 2026-11-30..2026-11-30",
-  "[12:41:35] fchart ok KPI200: 2000 rows, last 2026-11-30",
-  "[12:41:36] yahoo 005490.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:38] fchart ok 005490: 2000 rows, last 2026-11-30",
-  "[12:41:38] yahoo 005930.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:39] fchart ok 005930: 2000 rows, last 2026-11-30",
-  "[12:41:39] yahoo 066570.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:40] fchart ok 066570: 2000 rows, last 2026-11-30",
-  "[12:41:40] yahoo 000660.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:42] fchart ok 000660: 2000 rows, last 2026-11-30",
-  "[12:41:42] yahoo 005380.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:43] fchart ok 005380: 2000 rows, last 2026-11-30"
+  "[20:08:25] yahoo ^KS200: 1 rows 2026-12-01..2026-12-01",
+  "[20:08:26] fchart ok KPI200: 2000 rows, last 2026-12-01",
+  "[20:08:28] yahoo 005490.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:29] fchart ok 005490: 2000 rows, last 2026-12-01",
+  "[20:08:29] yahoo 005930.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:30] fchart ok 005930: 2000 rows, last 2026-12-01",
+  "[20:08:30] yahoo 066570.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:31] fchart ok 066570: 2000 rows, last 2026-12-01",
+  "[20:08:31] yahoo 000660.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:32] fchart ok 000660: 2000 rows, last 2026-12-01",
+  "[20:08:33] yahoo 005380.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:34] fchart ok 005380: 2000 rows, last 2026-12-01"
  ],
- "scan_cursor": 24175,
+ "scan_cursor": 24325,
  "log": [
-  "[12:38:34] start: cached products=813 excluded=3883 FULL_SCAN=False MAX_PROBES=260",
-  "[12:38:37] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
-  "[12:38:39] [redeemed] page1 rows=0 html_len=545",
-  "[12:38:41] [redeemed] GET variant rows=0",
-  "[12:38:41] [redeemed] total redeemed entries found=0 ok=False",
-  "[12:38:49] list endpoint candidates: ['/hks/hks4000/n02_1.do', '/hks/hks4000/n06.do', '/hks/hks4023/n01_1.do', '/hks/hks4023/p07.do', '/hks/hks4048/r05.do', '/hks/hks4049/v03_11.do', '/hks/hks4049/v03_21.do', '/hks/hks4049/v03_22.do', '/hks/hks4049/v03_32.do', '/hks/hks4049/v05_02.do', '/hks/hks4054/v03.do']",
-  "[12:40:17] recent scan: rate=4.55/day est_now=11976 max_known=11672",
-  "[12:41:25] discovery: probes=150 new=0 total_products=813 cursor=24175",
-  "[12:41:26] [ksd] getErlyRedELSInfo KR6MD0008WP2 resultCode=3 NODATA_ERROR",
-  "[12:41:27] [ksd] getErlyRedELSInfo KR6MD0008VJ7 resultCode=3 NODATA_ERROR",
-  "[12:41:28] [ksd] getErlyRedELSInfo KR6MD0008VH1 resultCode=3 NODATA_ERROR",
-  "[12:41:30] [ksd] getErlyRedELSInfo KR6MD0008VF5 resultCode=3 NODATA_ERROR",
-  "[12:41:31] [ksd] getErlyRedELSInfo KR6MD0008VE8 resultCode=3 NODATA_ERROR",
-  "[12:41:32] [ksd] getErlyRedELSInfo KR6MD0008V82 resultCode=3 NODATA_ERROR",
-  "[12:41:32] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
-  "[12:41:34] ksd redemption check: candidates=8 checked=8 redeemed=2",
-  "[12:41:34] ksd condition fill: need=0 tried=0 filled=0",
-  "[12:41:34] active products: 812 (redeemed list entries=2172, source ok=False)",
-  "[12:41:34] yahoo ^KS200: 1 rows 2026-11-30..2026-11-30",
-  "[12:41:35] fchart ok KPI200: 2000 rows, last 2026-11-30",
-  "[12:41:36] yahoo 005490.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:38] fchart ok 005490: 2000 rows, last 2026-11-30",
-  "[12:41:38] yahoo 005930.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:39] fchart ok 005930: 2000 rows, last 2026-11-30",
-  "[12:41:39] yahoo 066570.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:40] fchart ok 066570: 2000 rows, last 2026-11-30",
-  "[12:41:40] yahoo 000660.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:42] fchart ok 000660: 2000 rows, last 2026-11-30",
-  "[12:41:42] yahoo 005380.KS: 1713 rows 2019-12-02..2026-11-30",
-  "[12:41:43] fchart ok 005380: 2000 rows, last 2026-11-30",
-  "[12:41:44] elt: 27 products, counts={'defer': 14, 'redeemed': 3, 'risk': 8, 'pass': 2}"
+  "[20:05:30] start: cached products=788 excluded=3908 FULL_SCAN=False MAX_PROBES=260",
+  "[20:05:33] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
+  "[20:05:35] [redeemed] page1 rows=0 html_len=545",
+  "[20:05:37] [redeemed] GET variant rows=0",
+  "[20:05:37] [redeemed] total redeemed entries found=0 ok=False",
+  "[20:05:44] list endpoint candidates: ['/hks/hks4000/n02_1.do', '/hks/hks4000/n06.do', '/hks/hks4023/n01_1.do', '/hks/hks4023/p07.do', '/hks/hks4048/r05.do', '/hks/hks4049/v03_11.do', '/hks/hks4049/v03_21.do', '/hks/hks4049/v03_22.do', '/hks/hks4049/v03_32.do', '/hks/hks4049/v05_02.do', '/hks/hks4054/v03.do']",
+  "[20:07:02] recent scan: rate=4.53/day est_now=11979 max_known=11672",
+  "[20:08:06] discovery: probes=150 new=0 total_products=788 cursor=24325",
+  "[20:08:07] [ksd] getErlyRedELSInfo KR6MD0008GB5 resultCode=3 NODATA_ERROR",
+  "[20:08:08] [ksd] getErlyRedELSInfo KR6MD0008GA7 resultCode=3 NODATA_ERROR",
+  "[20:08:09] [ksd] getErlyRedELSInfo KR6MD0008G99 resultCode=3 NODATA_ERROR",
+  "[20:08:10] [ksd] getErlyRedELSInfo KR6MD0008G81 resultCode=3 NODATA_ERROR",
+  "[20:08:11] [ksd] getErlyRedELSInfo KR6MD0008G73 resultCode=3 NODATA_ERROR",
+  "[20:08:12] [ksd] getErlyRedELSInfo KR6MD0008G65 resultCode=3 NODATA_ERROR",
+  "[20:08:12] [ksd] getErlyRedELSInfo KR6MD0008G57 resultCode=3 NODATA_ERROR",
+  "[20:08:14] [ksd] getErlyRedELSInfo KR6MD0008G40 resultCode=3 NODATA_ERROR",
+  "[20:08:14] [ksd] getErlyRedELSInfo KR6MD0008G32 resultCode=3 NODATA_ERROR",
+  "[20:08:15] [ksd] getErlyRedELSInfo KR6MD0008G24 resultCode=3 NODATA_ERROR",
+  "[20:08:16] [ksd] getErlyRedELSInfo KR6MD0008G16 resultCode=3 NODATA_ERROR",
+  "[20:08:16] [ksd] getErlyRedELSInfo KR6MD0008G08 resultCode=3 NODATA_ERROR",
+  "[20:08:17] [ksd] getErlyRedELSInfo KR6MD0008FZ6 resultCode=3 NODATA_ERROR",
+  "[20:08:18] [ksd] getErlyRedELSInfo KR6MD0008FY9 resultCode=3 NODATA_ERROR",
+  "[20:08:19] [ksd] getErlyRedELSInfo KR6MD0008FX1 resultCode=3 NODATA_ERROR",
+  "[20:08:19] [ksd] getErlyRedELSInfo KR6MD0008FW3 resultCode=3 NODATA_ERROR",
+  "[20:08:20] [ksd] getErlyRedELSInfo KR6MD0008FV5 resultCode=3 NODATA_ERROR",
+  "[20:08:21] [ksd] getErlyRedELSInfo KR6MD0008FT9 resultCode=3 NODATA_ERROR",
+  "[20:08:22] [ksd] getErlyRedELSInfo KR6MD0008FS1 resultCode=3 NODATA_ERROR",
+  "[20:08:23] [ksd] getErlyRedELSInfo KR6MD0007NL2 resultCode=3 NODATA_ERROR",
+  "[20:08:23] [ksd] getErlyRedELSInfo KR6MD00073P8 resultCode=3 NODATA_ERROR",
+  "[20:08:24] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
+  "[20:08:24] ksd redemption check: candidates=22 checked=22 redeemed=1",
+  "[20:08:24] ksd condition fill: need=0 tried=0 filled=0",
+  "[20:08:24] active products: 788 (redeemed list entries=2173, source ok=False)",
+  "[20:08:25] yahoo ^KS200: 1 rows 2026-12-01..2026-12-01",
+  "[20:08:26] fchart ok KPI200: 2000 rows, last 2026-12-01",
+  "[20:08:28] yahoo 005490.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:29] fchart ok 005490: 2000 rows, last 2026-12-01",
+  "[20:08:29] yahoo 005930.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:30] fchart ok 005930: 2000 rows, last 2026-12-01",
+  "[20:08:30] yahoo 066570.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:31] fchart ok 066570: 2000 rows, last 2026-12-01",
+  "[20:08:31] yahoo 000660.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:32] fchart ok 000660: 2000 rows, last 2026-12-01",
+  "[20:08:33] yahoo 005380.KS: 1714 rows 2019-12-02..2026-12-01",
+  "[20:08:34] fchart ok 005380: 2000 rows, last 2026-12-01",
+  "[20:08:35] elt: 27 products, counts={'defer': 13, 'redeemed': 3, 'risk': 4, 'pass': 7}"
  ]
 }

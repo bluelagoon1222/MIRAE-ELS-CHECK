@@ -8623,246 +8623,6 @@
    "assets": null
   }
  },
- "KR6MD0006G42": {
-  "isin": "KR6MD0006G42",
-  "seq": 8356,
-  "type": "ELS",
-  "code": "35720",
-  "name": "미래에셋증권(ELS)35720",
-  "coupon": 6.6,
-  "ladder": [
-   95,
-   95,
-   85,
-   85,
-   80,
-   80
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2024-12-04",
-  "ref_date": "2024-12-04",
-  "evals": [
-   [
-    1,
-    "2025-05-30"
-   ],
-   [
-    2,
-    "2025-12-01"
-   ],
-   [
-    3,
-    "2026-05-29"
-   ],
-   [
-    4,
-    "2026-12-01"
-   ],
-   [
-    5,
-    "2027-06-01"
-   ]
-  ],
-  "mat_eval": "2027-06-01",
-  "mat_pay": "2027-12-03",
-  "ki": {
-   "Nikkei225": 50.0,
-   "EuroStoxx50": 50.0,
-   "S&P500": 50.0
-  },
-  "no_ki": false,
-  "assets": [
-   "Nikkei225",
-   "EuroStoxx50",
-   "S&P500"
-  ],
-  "lizard": true,
-  "lizard_rules": [
-   [
-    2,
-    50.0
-   ],
-   [
-    3,
-    50.0
-   ]
-  ],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0006G42.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0006G42",
-  "fetched": "2026-10-01",
-  "parse_version": 5,
-  "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
-  "ksd_public": false,
-  "ksd": {
-   "fetched": "2026-11-20",
-   "basic": null,
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2025-05-30",
-     "eval_end": "2025-05-30",
-     "pay_date": "2025-06-05",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 0.5499999999999972,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "① 6개월 째 자동조기상환 평가일에 모든 기초자산의 자동조기상환 평가지수가 모두 각각의 최초기준지수의 95%보다 크거나 같은 경우 / ① 모든 기초자산의 만기평가가격이 각 최초기준가격의 80% 이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2025-12-01",
-     "eval_end": "2025-12-01",
-     "pay_date": "2025-12-04",
-     "barrier": null,
-     "lizard": 50.0,
-     "payout": 0.5499999999999972,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "② 12개월 째 자동조기상환 평가일에 모든 기초자산의 자동조기상환 평가지수가 모두 각각의 최초기준지수의 95%보다 크거나 같은 경우 / ② 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 50%미만으로 하락한 적이 없고, 모든 기초자산의 만기평가지수가 각 최초기준가격의 50%이상인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2026-05-29",
-     "eval_end": "2026-05-29",
-     "pay_date": "2026-06-04",
-     "barrier": null,
-     "lizard": 50.0,
-     "payout": 0.0,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "③ 18개월 째 자동조기상환 평가일에 모든 기초자산의 자동조기상환 평가지수가 모두 각각의 최초기준지수의 85%보다 크거나 같은 경우 / ③ 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 50%미만으로 하락한 적이 없고, 모든 기초자산 중 어느 하나라도 만기평가지수가 각 최초기준가격의 50%미만인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2026-12-01",
-     "eval_end": "2026-12-01",
-     "pay_date": "2026-12-04",
-     "barrier": 50.0,
-     "lizard": null,
-     "payout": null,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "④ 24개월 째 자동조기상환 평가일에 모든 기초자산의 자동조기상환 평가지수가 모두 각각의 최초기준지수의 85%보다 크거나 같은 경우 / ④ 모든 기초자산 중 어느 하나라도 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 50%미만으로 하락한 적이 있고, 모든 기초자산의 만기평가지수가 각 최초기준가격의 50%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2027-06-01",
-     "eval_end": "2027-06-01",
-     "pay_date": "2027-06-04",
-     "barrier": null,
-     "lizard": null,
-     "payout": null,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "⑤ 30개월 째 자동조기상환 평가일에 모든 기초자산의 자동조기상환 평가지수가 모두 각각의 최초기준지수의 80%보다 크거나 같은 경우 / ⑤ 모든 기초자산 중 어느 하나라도 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 50%미만으로 하락한 적이 있고, 모든 기초자산 중 어느 하나라도 만기평가지수가 각 최초기준가격의 50%미만인 경우"
-    }
-   ],
-   "xrc": [
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 4878.51
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "2",
-     "ratio": 95.0,
-     "price": 4634.5845
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 4146.7335
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 3902.808
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 39248.86
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "2",
-     "ratio": 95.0,
-     "price": 37286.417
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 33361.531
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 31399.088
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 6049.88
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "2",
-     "ratio": 95.0,
-     "price": 5747.386
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 5142.398
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 4839.904
-    }
-   ],
-   "assets": {
-    "1": {
-     "name": null,
-     "code": "KR6MD0006G42"
-    },
-    "2": {
-     "name": null,
-     "code": "KR6MD0006G42"
-    },
-    "3": {
-     "name": null,
-     "code": "KR6MD0006G42"
-    }
-   }
-  },
-  "ksd_conds": true,
-  "payouts": {
-   "1": 0.55,
-   "2": 0.55,
-   "3": 0.0
-  },
-  "ksd_ref": {
-   "Nikkei225": 39248.86
-  },
-  "source": "web+ksd"
- },
  "KR6MD0006GA1": {
   "isin": "KR6MD0006GA1",
   "seq": 8362,
@@ -15948,6 +15708,10 @@
    "conds": null,
    "xrc": null,
    "assets": null
+  },
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
   }
  },
  "KR6MD0007491": {
@@ -26774,7 +26538,11 @@
    "2": 0.8,
    "3": 0.0
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0007Q64": {
   "isin": "KR6MD0007Q64",
@@ -53843,7 +53611,11 @@
    "4": 22.0,
    "5": 27.5
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008FT9": {
   "isin": "KR6MD0008FT9",
@@ -53940,7 +53712,11 @@
    "6": 27.0,
    "7": 33.75
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008FV5": {
   "isin": "KR6MD0008FV5",
@@ -54059,7 +53835,11 @@
    "10": 39.0,
    "11": 42.9
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008FW3": {
   "isin": "KR6MD0008FW3",
@@ -54146,7 +53926,11 @@
    "4": 33.0,
    "5": 41.25
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008FX1": {
   "isin": "KR6MD0008FX1",
@@ -54224,7 +54008,11 @@
    "4": 33.0,
    "5": 41.25
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008FY9": {
   "isin": "KR6MD0008FY9",
@@ -54347,7 +54135,11 @@
    "10": 43.75,
    "11": 48.12
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008FZ6": {
   "isin": "KR6MD0008FZ6",
@@ -54470,7 +54262,11 @@
    "10": 45.0,
    "11": 49.5
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G08": {
   "isin": "KR6MD0008G08",
@@ -54555,7 +54351,11 @@
    "4": 36.4,
    "5": 45.5
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G16": {
   "isin": "KR6MD0008G16",
@@ -54640,7 +54440,11 @@
    "4": 40.0,
    "5": 50.0
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G24": {
   "isin": "KR6MD0008G24",
@@ -54744,6 +54548,10 @@
    "conds": null,
    "xrc": null,
    "assets": null
+  },
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
   }
  },
  "KR6MD0008G32": {
@@ -54829,7 +54637,11 @@
    "4": 51.0,
    "5": 63.75
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G40": {
   "isin": "KR6MD0008G40",
@@ -54916,7 +54728,11 @@
    "4": 35.0,
    "5": 43.75
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G57": {
   "isin": "KR6MD0008G57",
@@ -55039,7 +54855,11 @@
    "10": 47.5,
    "11": 52.25
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G65": {
   "isin": "KR6MD0008G65",
@@ -55162,7 +54982,11 @@
    "10": 48.75,
    "11": 53.62
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G73": {
   "isin": "KR6MD0008G73",
@@ -55247,7 +55071,11 @@
    "4": 42.2,
    "5": 52.75
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G81": {
   "isin": "KR6MD0008G81",
@@ -55337,7 +55165,11 @@
    "5": 48.6,
    "6": 60.75
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008G99": {
   "isin": "KR6MD0008G99",
@@ -55422,7 +55254,11 @@
    "4": 36.6,
    "5": 45.75
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008GA7": {
   "isin": "KR6MD0008GA7",
@@ -55512,7 +55348,11 @@
    "5": 68.0,
    "6": 85.0
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008GB5": {
   "isin": "KR6MD0008GB5",
@@ -55597,7 +55437,11 @@
    "4": 46.4,
    "5": 58.0
   },
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_red": {
+   "checked": "2026-12-01",
+   "date": null
+  }
  },
  "KR6MD0008GD1": {
   "isin": "KR6MD0008GD1",
