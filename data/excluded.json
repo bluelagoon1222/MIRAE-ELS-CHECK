@@ -15646,5 +15646,37 @@
  "KR6MD0008HA5": {
   "reason": "redeemed:confirmed",
   "date": "2026-09-08"
+ },
+ "KR6MD0007YT2": {
+  "reason": "matured",
+  "date": "2026-12-04"
+ },
+ "KR6MD0006006": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
+ },
+ "KR6MD00060T7": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
+ },
+ "KR6MD0006GZ8": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
+ },
+ "KR6MD0006H09": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
+ },
+ "KR6MD0006H17": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
+ },
+ "KR6MD0006J49": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
+ },
+ "KR6MD0006J56": {
+  "reason": "redeemed:confirmed",
+  "date": "2025-06-10"
  }
 }
