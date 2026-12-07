@@ -444,7 +444,8 @@ function refreshMoney(){
 function nb(s){ return String(s==null?'':s).replace(/(\d{4}-\d{2}-\d{2})/g,'<span class="nw">$1</span>'); }
 function kiLv(p,a){ if(p.no_ki) return null; if(a&&a.ki!=null&&a.ki!=='') return +a.ki; return p.ki_level!=null?+p.ki_level:null; }
 function bigMeta(p,type){
-  const lad=(p.ladder||[]).filter(x=>x!=null).map(x=>+x%1?(+x).toFixed(1):String(+x)).join('-')||'-';
+  const lzBy={}; (p.schedule||[]).forEach((e,i)=>{ if(e.lizard!=null) lzBy[i]=e.lizard; });
+  const lad=(p.ladder||[]).map((x,i)=>x==null?null:((+x%1?(+x).toFixed(1):String(+x))+(lzBy[i]!=null?`(L${+lzBy[i]})`:''))).filter(x=>x!=null).join('-')||'-';
   let ki;
   if(p.no_ki) ki='<span class="kib noki">NO KI</span>';
   else{ const ks=(p.assets||[]).map(a=>kiLv(p,a)).filter(x=>x!=null); ki=ks.length?`<span class="kib ki">KI ${Math.max(...ks)}</span>`:'<span class="kib unk">KI 미확인</span>'; }

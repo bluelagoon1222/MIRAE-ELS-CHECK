@@ -920,7 +920,10 @@ def build_schedule(p):
     ladder = p.get("ladder") or []
     evals = list(p.get("evals") or [])
     sched = []
-    dates = [d for _, d in evals]
+    dates = []
+    for _, d in evals:               # one row per evaluation date (a repeated date is the same evaluation)
+        if d not in dates:
+            dates.append(d)
     me = p.get("mat_eval")
     if me and (not dates or dates[-1] != me):
         dates.append(me)
