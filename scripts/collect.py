@@ -1435,6 +1435,9 @@ def main():
             for k in ("ksd", "ksd_ref", "ksd_public", "ksd_red", "ksd_cond_attempts", "ksd_asset_names"):
                 if k in p and k not in res:
                     res[k] = p[k]
+            for k in ("issue_date", "ref_date", "mat_pay"):   # dates filled earlier from PDF / KSD fallback
+                if not res.get(k) and p.get(k):
+                    res[k] = p[k]
             if not res.get("evals") and p.get("evals"):
                 for k in ("evals", "mat_eval", "ladder", "lizard", "lizard_rules"):
                     if p.get(k) is not None and not res.get(k):
