@@ -1156,10 +1156,18 @@ def judge(p, red=None):
             if worst_min is not None:
                 if worst_min >= pct:
                     note = f"리자드: {ev['n']}차({ev['date']})까지 {pct}% 미만 하락이 없으면 리자드 상환 — 현재 기간 최저 {worst_min:.1f}%로 조건 유지 중"
-                    if j["status"] in ("defer", "risk"):
+                    exp_n = (j.get("expected") or {}).get("n", 99)
+                    if j["status"] in ("defer", "risk") and exp_n > ev["n"]:
+                        # lizard redemption comes first: make the headline sentence say so (same as the expected box)
+                        j["status"] = "defer"
+                        j["expected"] = {"n": ev["n"], "date": ev["date"], "months": ev["months"], "barrier": pct, "ret": ret_at(ev), "lizard": True}
+                        knock_sfx = " ※ 과거 낙인 터치 이력이 있으나 배리어 충족 시 정상 상환" if knocked else ""
+                        head = (f"{nxt['n']}차({nxt['date']}) 배리어 {nxt['barrier']}% 미달 (최저 {worst['label']} {wr:.1f}%, +{need:.1f}% 필요) → "
+                                if ev["n"] != nxt["n"] else f"{nxt['n']}차({nxt['date']}) 배리어 {nxt['barrier']}% 미달 (최저 {worst['label']} {wr:.1f}%) → ")
+                        j["message"] = (head + f"현 수준 유지 시 {ev['n']}차({ev['date']}) 리자드 상환 예상 (세전 약 {ret_at(ev)}%) — "
+                                        f"{ev['n']}차까지 {pct}% 미만 하락이 없어야 함, 현재 기간 최저 {worst_min:.1f}%" + knock_sfx)
+                    elif j["status"] in ("defer", "risk"):
                         j["message"] += " · " + note
-                        if j["status"] == "defer" and (j.get("expected") or {}).get("n", 99) > ev["n"]:
-                            j["expected"] = {"n": ev["n"], "date": ev["date"], "months": ev["months"], "barrier": pct, "ret": ret_at(ev), "lizard": True}
                     else:
                         out["flags"].append(note)
                 else:
