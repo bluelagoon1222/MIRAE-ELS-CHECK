@@ -117,7 +117,7 @@ def fetch_html(url, **kw):
             pass
     return r.text
 
-PARSE_VERSION = 5
+PARSE_VERSION = 6  # v6 (2026-12-07): re-read page schedule after KSD condition-parse bug
 KDATE = re.compile(r"(\d{4})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일|(\d{4})[.\-/](\d{1,2})[.\-/](\d{1,2})")
 
 def kdate(s):
@@ -1181,23 +1181,34 @@ def judge(p, red=None):
 # ---------------------------------------------------------------------------
 def ksd_pass(products, redeemed, excluded, info):
     today = TODAY.isoformat()
-    since = (TODAY - timedelta(days=25)).isoformat()
-    # 1) redemption confirmation: products with an evaluation date in the last 25 days, newest first
+    # 1) redemption confirmation (official KSD record), newest evaluation first.
+    #    An evaluation is re-checked daily for 10 days (KSD posts with a lag); older
+    #    evaluations never checked since they happened are checked once.
     cands = []
+    mat_cands = []
     for isin, p in products.items():
         if isin in excluded or p.get("type") != "ELS":
             continue
         if redeemed.get(isin):
             continue
         last_chk = (p.get("ksd_red") or {}).get("checked")
-        evs = [d for _, d in (p.get("evals") or [])] + ([p["mat_eval"]] if p.get("mat_eval") else [])
-        recent = [d for d in evs if since <= d <= today]
-        if not recent:
+        evs = [d for _, d in (p.get("evals") or [])]
+        if p.get("mat_eval") and p["mat_eval"] not in evs:
+            evs.append(p["mat_eval"])
+        passed = [d for d in evs if d < today]
+        if not passed:
             continue
-        if last_chk and last_chk >= max(recent):
-            continue  # already checked after the latest evaluation
-        cands.append((max(recent), isin))
-    cands.sort(reverse=True)
+        latest = max(passed)
+        recheck_until = (date.fromisoformat(latest) + timedelta(days=10)).isoformat()
+        if last_chk and last_chk > latest and last_chk >= min(recheck_until, today):
+            continue
+        if last_chk and last_chk > recheck_until:
+            continue
+        if p.get("mat_eval") and latest >= p["mat_eval"]:
+            mat_cands.append((latest, isin))   # at/after maturity: basic info carries the redemption date
+        else:
+            cands.append((latest, isin))
+    cands.sort(reverse=True); mat_cands.sort(reverse=True)
     n_red = 0; n_chk = 0
     for _, isin in cands:
         if ksd_mod.remaining("getErlyRedELSInfo") <= 0:
@@ -1211,8 +1222,22 @@ def ksd_pass(products, redeemed, excluded, info):
             redeemed[isin] = {"date": None if d == "unknown" else d, "kind": "조기상환", "name": products[isin].get("name"), "source": "ksd"}
             n_red += 1
         time.sleep(0.2)
+    for _, isin in mat_cands:
+        if ksd_mod.remaining("getDerivCombiIsinInfoN1") <= 0:
+            break
+        basic, ok = ksd_mod.basic_info(isin)
+        if not ok:
+            break
+        n_chk += 1
+        d = (basic or {}).get("redeemed_date")
+        products[isin]["ksd_red"] = {"checked": today, "date": d}
+        if d:
+            red_kind = "만기상환" if products[isin].get("mat_eval") and d >= products[isin]["mat_eval"] else "상환"
+            redeemed[isin] = {"date": d, "kind": red_kind, "name": products[isin].get("name"), "source": "ksd"}
+            n_red += 1
+        time.sleep(0.2)
     info["red_checked"] = n_chk; info["red_found"] = n_red
-    log(f"ksd redemption check: candidates={len(cands)} checked={n_chk} redeemed={n_red}")
+    log(f"ksd redemption check: early={len(cands)} maturity={len(mat_cands)} checked={n_chk} redeemed={n_red}")
 
     # 2) fill conditions for products with no schedule (or no official base price yet), newest first
     need = [p for isin, p in products.items() if isin not in excluded and p.get("type") == "ELS"
@@ -1254,23 +1279,30 @@ def ksd_pass(products, redeemed, excluded, info):
         if conds and conds.get("rows"):
             rows = conds["rows"]
             p["ksd_conds"] = True
+            p["ksd_conds_v"] = 2
             evs = [(r["n"], r["eval_end"]) for r in rows if r.get("eval_end")]
-            if evs:
+            # the product page is the primary source; KSD only fills what the page did not give
+            had_evals = bool(p.get("evals"))
+            if evs and not had_evals:
                 p["evals"] = evs; p["mat_eval"] = evs[-1][1]; changed = True
             bars = [r.get("barrier") for r in rows]
-            if bars and all(b is not None for b in bars):
+            if bars and all(b is not None for b in bars) and not p.get("ladder"):
                 p["ladder"] = [int(b) if float(b) == int(b) else b for b in bars]
             lz = [[r["n"], r["lizard"]] for r in rows if r.get("lizard")]
-            if lz:
+            if lz and not p.get("lizard_rules"):
                 p["lizard"] = True; p["lizard_rules"] = lz
+            # payouts only when the KSD schedule lines up date-for-date with the product schedule
+            same_sched = [d for _, d in (p.get("evals") or [])] == [d for _, d in evs]
             pays = {r["n"]: round(r["payout"], 2) for r in rows if r.get("payout") is not None}
-            if pays:
+            if pays and same_sched:
                 p["payouts"] = pays
                 # coupon (annualised) from the first payout if the page didn't give one
                 if not p.get("coupon") and p.get("period_months"):
                     first = rows[0]
                     if first.get("payout") is not None:
                         p["coupon"] = round(first["payout"] * 12.0 / p["period_months"], 2)
+            elif not same_sched:
+                p.pop("payouts", None)
             if conds.get("ki") and not p.get("ki"):
                 p["ki"] = {a: conds["ki"] for a in (p.get("assets") or [])}
                 p["ki_level"] = conds["ki"]
@@ -1399,6 +1431,14 @@ def main():
         err_streak = 0
         if isinstance(res, dict):
             res["parse_attempts"] = p.get("parse_attempts", 0) + 1
+            # keep official KSD data (base prices etc. cost API quota); drop KSD-derived payouts from the old parser
+            for k in ("ksd", "ksd_ref", "ksd_public", "ksd_red", "ksd_cond_attempts", "ksd_asset_names"):
+                if k in p and k not in res:
+                    res[k] = p[k]
+            if not res.get("evals") and p.get("evals"):
+                for k in ("evals", "mat_eval", "ladder", "lizard", "lizard_rules"):
+                    if p.get(k) is not None and not res.get(k):
+                        res[k] = p[k]
             products[p["isin"]] = res
             if res.get("ladder") is not None and (res.get("ref_date") or res.get("issue_date")) and res.get("evals"):
                 fixed += 1
@@ -1416,6 +1456,22 @@ def main():
         save_json(os.path.join(DATA, "parse_debug.json"), debug)
     for p in products.values():
         p.pop("_text_head", None)
+    # products the page could not re-read: undo the old KSD condition-parse damage locally
+    for p in products.values():
+        if p.get("parse_version", 0) >= PARSE_VERSION or not p.get("ksd_conds") or p.get("ksd_conds_v") == 2:
+            continue
+        p.pop("payouts", None)
+        evs = p.get("evals") or []
+        seen, dedup, remap = set(), [], {}
+        for n, d in evs:
+            if d in seen:
+                remap[n] = [m for m, dd in dedup if dd == d][0]
+                continue
+            seen.add(d); remap[n] = len(dedup) + 1; dedup.append([len(dedup) + 1, d])
+        if len(dedup) != len(evs):
+            p["evals"] = dedup
+            p["lizard_rules"] = [[remap.get(n, n), v] for n, v in (p.get("lizard_rules") or [])]
+            p["schedule_suspect"] = True
 
     # ---- KSD open API pass (quota-aware) ----
     ksd_info = {"enabled": False}

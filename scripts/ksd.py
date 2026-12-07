@@ -198,40 +198,52 @@ def red_conditions(isin):
     items, ok = call("getRedCondiInfoN1", isin, rows=100)
     if not items:
         return None, ok
-    by_seq = {}
+    # Rows are keyed by (redCondiTpcd, valatNtimesSeq): maturity rows (tpcd 2) restart
+    # valatNtimesSeq at 1, so keying by seq alone merged the maturity condition into the
+    # 1st early-redemption row (wrong 1st payout, maturity date lost). Lizard rows are
+    # merged into the early row with the same evaluation date (they are not extra evaluations).
+    by_key = {}
     ki_level = None
     for it in items:
         txt = (it.get("redCondiContent") or "")
         formula = (it.get("redFormulaContent") or "")
         seq = _num(it.get("valatNtimesSeq"))
+        tpcd = str(it.get("redCondiTpcd") or "")
         end = _dt(it.get("midValatExpryDt")); beg = _dt(it.get("midValatBeginDt")); pay = _dt(it.get("midValatPayDt"))
         m_ki = PCT_KI.search(txt)
         if m_ki:
             ki_level = float(m_ki.group(1))
         if not end and not beg:
             continue
-        key = seq if seq is not None else end
-        row = by_seq.setdefault(key, {"n": seq, "eval_start": beg, "eval_end": end or beg, "pay_date": pay,
-                                      "barrier": None, "lizard": None, "payout": None, "is_maturity": ("만기" in txt),
-                                      "tpcd": it.get("redCondiTpcd"), "text": []})
+        is_mat = (tpcd == "2") or ("만기" in txt)
+        key = ("M",) if is_mat else (end or beg,)
+        row = by_key.setdefault(key, {"n": None, "eval_start": beg, "eval_end": end or beg, "pay_date": pay,
+                                      "barrier": None, "lizard": None, "payout": None, "lizard_payout": None,
+                                      "is_maturity": is_mat, "tpcd": tpcd, "text": []})
         row["text"].append(txt)
         m_up = PCT_UP.search(txt)
         m_lz = PCT_LZ.search(txt)
         m_pay = PCT_PAY.search(formula)
         payout = (float(m_pay.group(1)) - 100.0) if m_pay else None
-        if m_lz:
+        if m_lz and is_mat:
+            # maturity "never fell below X%" clause is the knock-in barrier, not a lizard
+            if ki_level is None:
+                ki_level = float(m_lz.group(1))
+        elif m_lz:
             row["lizard"] = float(m_lz.group(1))
-            if payout is not None and row["payout"] is None:
-                row["payout"] = payout
+            if payout is not None and row["lizard_payout"] is None:
+                row["lizard_payout"] = payout
         elif m_up:
-            row["barrier"] = float(m_up.group(1))
-            if payout is not None:
-                row["payout"] = payout
-        if "만기" in txt:
-            row["is_maturity"] = True
-    rows = sorted(by_seq.values(), key=lambda r: (r["eval_end"] or r["eval_start"]))
+            if row["barrier"] is None:          # first "이상" condition of the row is the redemption barrier
+                row["barrier"] = float(m_up.group(1))
+                if payout is not None:
+                    row["payout"] = payout
+    early = sorted((r for k, r in by_key.items() if k != ("M",)), key=lambda r: r["eval_end"] or r["eval_start"])
+    rows = early + ([by_key[("M",)]] if ("M",) in by_key else [])
     for i, r in enumerate(rows):
         r["n"] = i + 1
+        if r["payout"] is None and r["lizard_payout"] is not None:
+            r["payout"] = r["lizard_payout"]
         r["text"] = " / ".join(r["text"])[:400]
     return {"rows": rows, "ki": ki_level}, ok
 
