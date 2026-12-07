@@ -50,6 +50,9 @@ SCAN_START_SEQ = int(os.environ.get("SCAN_START_SEQ", "5700"))   # ~2023-08 issu
 MAX_PROBES = int(os.environ.get("MAX_PROBES", "1800" if FULL_SCAN else "260"))
 FORWARD_MISS_LIMIT = int(os.environ.get("FORWARD_MISS_LIMIT", "400" if FULL_SCAN else "150"))
 REQ_SLEEP = float(os.environ.get("REQ_SLEEP", "0.25"))
+EMPTY_RECHECK_DAYS = int(os.environ.get("EMPTY_RECHECK_DAYS", "3"))  # re-probe "empty" seqs near the frontier after N days
+RECHECK_BELOW = int(os.environ.get("RECHECK_BELOW", "150"))           # also re-check this many seqs below the newest known
+RECENT_MISS_LIMIT = int(os.environ.get("RECENT_MISS_LIMIT", "80"))   # stop after N misses beyond the newest known
 
 PRODUCTS_FILE = os.path.join(DATA, "products.json")   # parsed product cache (by ISIN)
 REDEEMED_FILE = os.path.join(DATA, "redeemed.json")   # redemption list from KSD SEIBro (by ISIN / CODE:xxxxx)
@@ -514,39 +517,54 @@ def discover(products, scan, excluded=None):
         elif res is None:
             scan.setdefault("empty", {})[isin] = TODAY.isoformat()
 
-    # 3) recent-first scan: estimate today's sequence number from known issue dates
-    #    and probe downward from there, so newly issued products are found first.
+    # 3) recent frontier scan (upward from the newest known product).
+    #    ISINs are assigned in sequence, and a sequence number probed before its
+    #    product page exists is recorded as "empty". Those marks must expire near
+    #    the frontier, otherwise every product issued after a wide scan is skipped
+    #    forever (bug found 2026-12-07: nothing new found after 2026-10-08).
     known_seqs = [p["seq"] for p in products.values() if p.get("seq")]
-    pairs = sorted((date.fromisoformat(p["issue_date"]), p["seq"]) for p in products.values()
-                   if p.get("seq") and p.get("issue_date"))
-    rate = 2.8  # seq per calendar day (fallback)
-    if len(pairs) >= 2 and (pairs[-1][0] - pairs[0][0]).days >= 45:
-        rate = max(1.0, (pairs[-1][1] - pairs[0][1]) / (pairs[-1][0] - pairs[0][0]).days)
-    if pairs:
-        est_now = int(pairs[-1][1] + rate * ((TODAY - pairs[-1][0]).days + 14))
-    else:
-        est_now = int(SCAN_START_SEQ + rate * (TODAY - date(2023, 8, 1)).days) + 40
-    recent_budget = int(os.environ.get("RECENT_PROBES", str(MAX_PROBES // 2 if FULL_SCAN else 120)))
-    if not pairs:
-        recent_budget = 0  # nothing to extrapolate from yet: let the forward scan build the base first
-    empty_seqs_set = set(isin_to_seq(i) for i in scan.get("empty", {}).keys())
-    checked_all = set(known_seqs) | empty_seqs_set | excluded_seqs
     max_known = max(known_seqs) if known_seqs else 0
-    s = est_now
+    recent_budget = int(os.environ.get("RECENT_PROBES", str(max(120, MAX_PROBES * 3 // 4))))
+    if not known_seqs:
+        recent_budget = 0  # nothing to extend from yet: let the forward scan build the base first
+    empty_map = scan.setdefault("empty", {})
+    # drop far-future empty marks left by old unbounded forward scans
+    for i in [i for i in empty_map if (isin_to_seq(i) or 0) > max_known + 400]:
+        del empty_map[i]
+    def fresh_empty(isin):
+        d = empty_map.get(isin)
+        if not d:
+            return False
+        try:
+            return (TODAY - date.fromisoformat(d)).days < EMPTY_RECHECK_DAYS
+        except Exception:
+            return False
+    s = max(SCAN_START_SEQ, max_known - RECHECK_BELOW)
     rp = 0
-    log(f"recent scan: rate={rate:.2f}/day est_now={est_now} max_known={max_known}")
-    while rp < recent_budget and probes < MAX_PROBES and s > max(max_known, SCAN_START_SEQ):
-        if s in checked_all:
-            s -= 1; continue
+    miss = 0
+    log(f"recent scan: from={s} max_known={max_known} budget={recent_budget}")
+    while rp < recent_budget and probes < MAX_PROBES:
+        cur_max = max_known
+        if s > cur_max and miss >= RECENT_MISS_LIMIT:
+            break
         isin = seq_to_isin(s)
+        if isin in products or isin in excluded or fresh_empty(isin):
+            if s > cur_max:
+                miss += 1
+            s += 1; continue
         res = probe_isin(isin); probes += 1; rp += 1; time.sleep(REQ_SLEEP)
         if isinstance(res, dict):
-            products[isin] = res; new += 1
+            products[isin] = res; new += 1; miss = 0
+            empty_map.pop(isin, None)
+            max_known = max(max_known, s)
+            log(f"recent scan: new {isin} {res.get('type')} {res.get('code')}")
         elif res is None:
-            scan.setdefault("empty", {})[isin] = TODAY.isoformat()
+            empty_map[isin] = TODAY.isoformat()
+            if s > cur_max:
+                miss += 1
         else:
             log("network error in recent scan, stopping"); break
-        s -= 1
+        s += 1
 
     # 4) forward sequence scan from cursor (fills the historical range)
     known_seqs = [p["seq"] for p in products.values() if p.get("seq")]
@@ -561,7 +579,7 @@ def discover(products, scan, excluded=None):
     consecutive_miss = 0
     checked = set(known_seqs) | set(empty_seqs) | excluded_seqs
     s = frontier
-    while probes < MAX_PROBES and consecutive_miss < FORWARD_MISS_LIMIT:
+    while probes < MAX_PROBES and consecutive_miss < FORWARD_MISS_LIMIT and (max_known is None or s <= max_known):
         if s in checked:
             s += 1
             continue
