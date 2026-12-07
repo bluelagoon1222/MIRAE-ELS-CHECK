@@ -43971,8 +43971,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-11",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-13"
   },
   "ksd_cond_attempts": 2
  },
@@ -44704,7 +44704,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -44814,7 +44814,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -44892,8 +44892,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-13"
   },
   "ksd_cond_attempts": 2
  },
@@ -45000,7 +45000,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -45091,7 +45091,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -45171,7 +45171,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -45251,8 +45251,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-16"
   },
   "ksd_cond_attempts": 2
  },
@@ -45331,8 +45331,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-16"
   },
   "ksd_cond_attempts": 2
  },
@@ -45416,8 +45416,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-12",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-16"
   },
   "ksd_cond_attempts": 2
  },
@@ -45496,8 +45496,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-13"
   },
   "ksd_cond_attempts": 2
  },
@@ -45576,8 +45576,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-13"
   },
   "ksd_cond_attempts": 2
  },
@@ -74025,7 +74025,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -74133,7 +74133,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -74395,7 +74395,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -74627,7 +74627,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -74893,7 +74893,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -74963,8 +74963,8 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-13"
   },
   "ksd_cond_attempts": 2
  },
@@ -75373,7 +75373,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-11-10",
+   "checked": "2026-12-07",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -75763,8 +75763,8 @@
   },
   "ksd_public": false,
   "ksd_red": {
-   "checked": "2026-11-11",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-16"
   },
   "ksd_cond_attempts": 2
  },
@@ -75823,8 +75823,8 @@
   },
   "ksd_public": false,
   "ksd_red": {
-   "checked": "2026-11-11",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-16"
   },
   "ksd_cond_attempts": 2
  },
@@ -76355,8 +76355,8 @@
   },
   "ksd_public": false,
   "ksd_red": {
-   "checked": "2026-11-11",
-   "date": null
+   "checked": "2026-12-07",
+   "date": "2026-11-16"
   },
   "ksd_cond_attempts": 2
  },
