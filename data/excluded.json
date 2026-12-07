@@ -15678,5 +15678,185 @@
  "KR6MD0006J56": {
   "reason": "redeemed:confirmed",
   "date": "2025-06-10"
+ },
+ "KR6MD00058P9": {
+  "reason": "matured",
+  "date": "2026-12-07"
+ },
+ "KR6MD0008YK9": {
+  "reason": "type:DLB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0008YQ6": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0008YR4": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0008YT0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0008ZM2": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00090B2": {
+  "reason": "type:DLB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00090C0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00090D8": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00090E6": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009117": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009158": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009166": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009174": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00091B0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00091C8": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00091W6": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009232": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009240": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00092P8": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00092T0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00092W4": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00093F7": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00093K7": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009455": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00094C2": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00094D0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00094E8": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00094F5": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00094S8": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00095C9": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00095D7": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00095Z0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009620": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD0009638": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00096S3": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00096T1": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00096V7": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00096X3": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00097J0": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00097K8": {
+  "reason": "type:ELB",
+  "date": "2026-12-07"
+ },
+ "KR6MD00060N0": {
+  "reason": "redeemed:confirmed",
+  "date": "2024-12-09"
+ },
+ "KR6MD0007JP1": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-04"
+ },
+ "KR6MD0007JQ9": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-04"
+ },
+ "KR6MD0007JR7": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-04"
  }
 }
