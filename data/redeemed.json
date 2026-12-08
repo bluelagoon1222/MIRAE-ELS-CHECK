@@ -13246,5 +13246,107 @@
   "kind": "조기상환",
   "name": "미래에셋증권(ELS)37743",
   "source": "ksd"
+ },
+ "KR6MD0008DZ1": {
+  "date": "2026-11-13",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37733",
+  "source": "ksd"
+ },
+ "KR6MD0008EM7": {
+  "date": "2026-11-12",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37753",
+  "source": "ksd"
+ },
+ "KR6MD0007KT1": {
+  "date": "2026-11-12",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37219",
+  "source": "ksd"
+ },
+ "KR6MD0008RJ5": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37998",
+  "source": "ksd"
+ },
+ "KR6MD0008RH9": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37997",
+  "source": "ksd"
+ },
+ "KR6MD0008RF3": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37995",
+  "source": "ksd"
+ },
+ "KR6MD0008RD8": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37993",
+  "source": "ksd"
+ },
+ "KR6MD0008RC0": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37992",
+  "source": "ksd"
+ },
+ "KR6MD0008RA4": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37990",
+  "source": "ksd"
+ },
+ "KR6MD0008R62": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37986",
+  "source": "ksd"
+ },
+ "KR6MD0008R54": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37985",
+  "source": "ksd"
+ },
+ "KR6MD0008R47": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37984",
+  "source": "ksd"
+ },
+ "KR6MD0008R39": {
+  "date": "2026-11-09",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37983",
+  "source": "ksd"
+ },
+ "KR6MD0008CW0": {
+  "date": "2026-11-06",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)36648",
+  "source": "ksd"
+ },
+ "KR6MD0008RT4": {
+  "date": "2026-11-06",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)38005",
+  "source": "ksd"
+ },
+ "KR6MD0008DG1": {
+  "date": "2026-11-05",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37731",
+  "source": "ksd"
+ },
+ "KR6MD0008DF3": {
+  "date": "2026-11-05",
+  "kind": "조기상환",
+  "name": "미래에셋증권(ELS)37730",
+  "source": "ksd"
  }
 }

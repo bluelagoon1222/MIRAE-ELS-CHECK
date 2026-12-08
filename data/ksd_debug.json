@@ -1,1 +1,166 @@
-{}
+{
+ "getErlyRedELSInfo": {
+  "sample_isin": "KR6MD0008DZ1",
+  "items": [
+   {
+    "repSecnNm": "미래에셋증권",
+    "korSecnNm": "미래에셋증권37733(ELS)",
+    "secnTpcd": "ELS",
+    "redDt": "20261113"
+   }
+  ],
+  "count": 1
+ },
+ "getRedCondiInfoN1": {
+  "sample_isin": "KR6MD00097M4",
+  "items": [
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "1",
+    "midValatPayDt": "20270303",
+    "midValatBeginDt": "20270225",
+    "midValatExpryDt": "20270225",
+    "redCondiContent": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우",
+    "redFormulaContent": "액면금액 x 105.875%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "2",
+    "midValatPayDt": "20270603",
+    "midValatBeginDt": "20270528",
+    "midValatExpryDt": "20270528",
+    "redCondiContent": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우",
+    "redFormulaContent": "액면금액 x 111.75%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "3",
+    "midValatPayDt": "20270903",
+    "midValatBeginDt": "20270831",
+    "midValatExpryDt": "20270831",
+    "redCondiContent": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 117.625%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "4",
+    "midValatPayDt": "20271203",
+    "midValatBeginDt": "20271130",
+    "midValatExpryDt": "20271130",
+    "redCondiContent": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 123.5%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "5",
+    "midValatPayDt": "20280303",
+    "midValatBeginDt": "20280228",
+    "midValatExpryDt": "20280228",
+    "redCondiContent": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 129.375%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "6",
+    "midValatPayDt": "20280602",
+    "midValatBeginDt": "20280530",
+    "midValatExpryDt": "20280530",
+    "redCondiContent": "모든 기초자산의 6차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 135.25%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "7",
+    "midValatPayDt": "20280901",
+    "midValatBeginDt": "20280829",
+    "midValatExpryDt": "20280829",
+    "redCondiContent": "모든 기초자산의 7차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 141.125%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "8",
+    "midValatPayDt": "20281201",
+    "midValatBeginDt": "20281128",
+    "midValatExpryDt": "20281128",
+    "redCondiContent": "모든 기초자산의 8차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 147%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "1",
+    "valatNtimesSeq": "9",
+    "midValatPayDt": "20290302",
+    "midValatBeginDt": "20290226",
+    "midValatExpryDt": "20290226",
+    "redCondiContent": "모든 기초자산의 9차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 152.875%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "2",
+    "valatNtimesSeq": "1",
+    "midValatPayDt": "20290607",
+    "midValatBeginDt": "20290529",
+    "midValatExpryDt": "20290529",
+    "redCondiContent": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 80% 이상인 경우",
+    "redFormulaContent": "액면금액 x 158.75%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "2",
+    "valatNtimesSeq": "2",
+    "midValatPayDt": "20290607",
+    "midValatBeginDt": "20290529",
+    "midValatExpryDt": "20290529",
+    "redCondiContent": "② 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 35% 미만으로 하락한 적이 없는 경우",
+    "redFormulaContent": "액면금액 x 158.75%"
+   },
+   {
+    "isin": "KR6MD00097M4",
+    "redCondiTpcd": "2",
+    "valatNtimesSeq": "3",
+    "midValatPayDt": "20290607",
+    "midValatBeginDt": "20290529",
+    "midValatExpryDt": "20290529",
+    "redCondiContent": "③ 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 35%미만으로 하락한 적이 있는 경우",
+    "redFormulaContent": "1) 실물인도대상자산으로 주식실물인도실물인도 주식수량 = (액면금액Ⅹ만기평가일종가/최초기준일종가)/전환기준환율/만기평가일종가(1주미만절사)2) 1주 미만은 현금지급현금결제금액 = (액면금액Ⅹ만기평가일종가/최초기준일종가)-(만기평가일종가Ⅹ실물인도수량Ⅹ전환기준환율)"
+   }
+  ],
+  "count": 12
+ },
+ "getDerivCombiIsinInfoN1": {
+  "sample_isin": "KR6MD00094V2",
+  "items": [
+   {
+    "isin": "KR6MD00094V2",
+    "korSecnNm": "미래에셋증권38272(ELS)",
+    "issucoCustno": "680",
+    "issuCurCd": "KRW",
+    "secnKacd": "4101",
+    "recuWhcd": "11",
+    "firstIssuQty": "8767000000",
+    "issuDt": "20261130",
+    "contDt": "20261130",
+    "xpirDt": "20291130",
+    "midredPossYn": "Y",
+    "redDt": "",
+    "derisecExerTpcd": "",
+    "prcpPrsvTpcd": "3",
+    "prcpPrsvRate": "0",
+    "colatSetupTpcd": "2",
+    "bassetCnt": "3",
+    "mmPayYn": "N"
+   }
+  ],
+  "count": 1
+ }
+}
