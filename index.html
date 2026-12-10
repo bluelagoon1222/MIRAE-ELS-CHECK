@@ -803,5 +803,35 @@ $('#ftext').addEventListener('input',renderBoard);
 window.addEventListener('hashchange',()=>{ const h=location.hash.replace('#',''); if(h&&h!==$('#q').value){ $('#q').value=h; search(h); } });
 load();
 </script>
+<!-- sj-tour: 사용법 안내 (공용 /tour/tour.js) -->
+<script>
+window.SJ_TOUR={key:'mirae-els',
+page:(()=>{let cur='home',prev={};const v=id=>{const e=document.getElementById(id);return !!(e&&e.style.display!=='none')};
+  return ()=>{const s={result:!!document.querySelector('#result .card .verdict'),board:v('boardWrap'),elt:v('eltWrap')};
+    for(const k in s){if(s[k]&&!prev[k])cur=k}if(cur!=='home'&&!s[cur])cur=Object.keys(s).find(k=>s[k])||'home';prev=s;return cur}})(),
+pages:{
+home:{label:'ELS/ELT 조회',steps:[
+{sel:'#q',k:'조회',h:'회차 번호로 조회',p:'고객 잔고의 \'미래에셋증권(ELS)38071\'에서 숫자 38071만 넣고 [조회]를 누릅니다. 두 자리만 쳐도 후보가 뜹니다. ELT는 \'Premier ELT 41호\'의 41만 넣습니다(세 자리 이하 숫자는 ELT로 조회).'},
+{sel:'#guide .legend',k:'색깔',h:'판정 색깔 보는 법',p:'초록 상환 가능 · 노랑 이월 예상 · 갈색 배리어 미달 · 빨강 낙인 발생 · 남색 상환 완료 · 회색 판정 불가입니다. 사모 ELS는 조회되지 않습니다.'},
+{sel:'#toggleBoard',k:'현황판',h:'ELS 전체 보기',p:'미상환 공모 ELS 전체를 평가일 임박순으로 보는 조기상환 현황판을 엽니다.'},
+{sel:'#toggleElt',k:'ELT',h:'ELT 전체 보기',p:'Premier ELT 현황판을 엽니다.'}]},
+result:{label:'조회 결과',steps:[
+{sel:'#result .verdict',k:'결론',h:'판정 결론',p:'전일 종가 기준으로 다음 평가일에 상환되는지, 안 되면 언제 상환이 예상되는지 한 문장으로 보여 줍니다. 색깔은 판정 결과입니다.'},
+{sel:'#result .actions',k:'PDF',h:'결과보기 · 결과공유',p:'[📄 결과보기]는 PDF로 열고, [📤 결과공유]는 PDF를 카카오톡·문자 등으로 보냅니다.'},
+{sel:'#result .principal',k:'원금',h:'투자원금 입력',p:'원금을 넣거나 1천만·3천만·5천만·1억 버튼을 누르면 평가일마다 세전·세후(15.4% 공제) 수익금이 계산됩니다. 원금은 이 브라우저에만 저장됩니다 (ELS만).'},
+{sel:'#result .atbl',k:'기초자산',h:'기초자산 현황',p:'기초자산별 최초기준가, 전일 종가, 현재 비율(최초 대비), 낙인 수준입니다.'},
+{sel:'#result .sched',k:'평가일',h:'평가일별 상환 조건',p:'초록은 상환된 회차, 주황 테두리는 다음 평가일, 회색은 조건 미충족으로 지나간 회차입니다.'},
+{sel:'#result .links',k:'원문',h:'상품 상세 · 요약설명서',p:'홈페이지 상품 상세와 요약설명서 PDF 원문으로 이동합니다.'}]},
+board:{label:'ELS 현황판',steps:[
+{sel:'#counts',k:'요약',h:'판정별 개수',p:'미상환 공모 ELS를 판정별로 센 숫자입니다.'},
+{sel:'#boardWrap [data-f]',k:'필터',h:'판정 필터',p:'전체 · 상환 가능 · 이월 예상 · 배리어 미달 · 낙인 · 30일 내 평가로 걸러 봅니다. 옆 칸에 기초자산(예: 테슬라)이나 회차를 넣어 찾습니다.'},
+{sel:'#board,#boardm',k:'목록',h:'현황판 목록',p:'평가일이 임박한 순서입니다. 회차를 누르면 위에 상세 결과가 열립니다.'}]},
+elt:{label:'ELT 현황판',steps:[
+{sel:'#eltCounts',k:'요약',h:'ELT 판정별 개수',p:'Premier ELT를 판정별로 센 숫자입니다.'},
+{sel:'#eltBoard,#eltBoardm',k:'목록',h:'ELT 현황판',p:'평가일 임박순 목록입니다. 회차를 누르면 상세 결과가 열립니다.'}]}
+}};
+</script>
+<script src="/tour/tour.js?v=1" defer></script>
+<!-- /sj-tour -->
 </body>
 </html>
