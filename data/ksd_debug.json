@@ -1,287 +1,126 @@
 {
  "getErlyRedELSInfo": {
-  "sample_isin": "KR6MD00071W8",
+  "sample_isin": "KR6MD0007SL1",
   "items": [
    {
     "repSecnNm": "미래에셋증권",
-    "korSecnNm": "미래에셋증권36216(사모/ELS)",
+    "korSecnNm": "미래에셋증권36555(사모/ELS)",
     "secnTpcd": "ELS",
-    "redDt": "20251212"
+    "redDt": "20260612"
    }
   ],
   "count": 1
  },
  "getDerivCombiIsinInfoN1": {
-  "sample_isin": "KR6MD00094R0",
+  "sample_isin": "KR6MD00090J5",
   "items": [
    {
-    "isin": "KR6MD00094R0",
-    "korSecnNm": "미래에셋증권36749(ELS)",
+    "isin": "KR6MD00090J5",
+    "korSecnNm": "미래에셋증권38173(ELS)",
     "issucoCustno": "680",
     "issuCurCd": "KRW",
     "secnKacd": "4101",
     "recuWhcd": "11",
-    "firstIssuQty": "450000000",
-    "issuDt": "20261207",
-    "contDt": "20261204",
-    "xpirDt": "20291204",
+    "firstIssuQty": "2825000000",
+    "issuDt": "20261015",
+    "contDt": "20261015",
+    "xpirDt": "20291015",
     "midredPossYn": "Y",
     "redDt": "",
     "derisecExerTpcd": "",
     "prcpPrsvTpcd": "3",
     "prcpPrsvRate": "0",
     "colatSetupTpcd": "2",
-    "bassetCnt": "3",
+    "bassetCnt": "1",
     "mmPayYn": "N"
    }
   ],
   "count": 1
  },
  "getRedCondiInfoN1": {
-  "sample_isin": "KR6MD00094R0",
+  "sample_isin": "KR6MD00090J5",
   "items": [
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "1",
     "valatNtimesSeq": "1",
-    "midValatPayDt": "20270604",
-    "midValatBeginDt": "20270602",
-    "midValatExpryDt": "20270602",
-    "redCondiContent": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우",
-    "redFormulaContent": "액면금액 x 104.15%"
+    "midValatPayDt": "20270415",
+    "midValatBeginDt": "20270412",
+    "midValatExpryDt": "20270412",
+    "redCondiContent": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우",
+    "redFormulaContent": "액면금액 x 105.5%"
    },
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "1",
     "valatNtimesSeq": "2",
-    "midValatPayDt": "20271203",
-    "midValatBeginDt": "20271201",
-    "midValatExpryDt": "20271201",
-    "redCondiContent": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우",
-    "redFormulaContent": "액면금액 x 108.3%"
+    "midValatPayDt": "20271015",
+    "midValatBeginDt": "20271012",
+    "midValatExpryDt": "20271012",
+    "redCondiContent": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우",
+    "redFormulaContent": "액면금액 x 111%"
    },
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "1",
     "valatNtimesSeq": "3",
-    "midValatPayDt": "20280602",
-    "midValatBeginDt": "20280531",
-    "midValatExpryDt": "20280531",
-    "redCondiContent": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 70%이상인 경우",
-    "redFormulaContent": "액면금액 x 112.45%"
+    "midValatPayDt": "20280414",
+    "midValatBeginDt": "20280410",
+    "midValatExpryDt": "20280410",
+    "redCondiContent": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우",
+    "redFormulaContent": "액면금액 x 116.5%"
    },
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "1",
     "valatNtimesSeq": "4",
-    "midValatPayDt": "20281204",
-    "midValatBeginDt": "20281130",
-    "midValatExpryDt": "20281130",
-    "redCondiContent": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 70%이상인 경우",
-    "redFormulaContent": "액면금액 x 116.6%"
+    "midValatPayDt": "20281013",
+    "midValatBeginDt": "20281010",
+    "midValatExpryDt": "20281010",
+    "redCondiContent": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우",
+    "redFormulaContent": "액면금액 x 122%"
    },
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "1",
     "valatNtimesSeq": "5",
-    "midValatPayDt": "20290604",
-    "midValatBeginDt": "20290531",
-    "midValatExpryDt": "20290531",
-    "redCondiContent": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 60%이상인 경우",
-    "redFormulaContent": "액면금액 x 120.75%"
+    "midValatPayDt": "20290413",
+    "midValatBeginDt": "20290410",
+    "midValatExpryDt": "20290410",
+    "redCondiContent": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우",
+    "redFormulaContent": "액면금액 x 127.5%"
    },
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "2",
     "valatNtimesSeq": "1",
-    "midValatPayDt": "20291204",
-    "midValatBeginDt": "20291130",
-    "midValatExpryDt": "20291130",
-    "redCondiContent": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 50% 이상인 경우",
-    "redFormulaContent": "액면금액 x 124.9%"
+    "midValatPayDt": "20291015",
+    "midValatBeginDt": "20291010",
+    "midValatExpryDt": "20291010",
+    "redCondiContent": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 70% 이상인 경우",
+    "redFormulaContent": "액면금액 x 133%"
    },
    {
-    "isin": "KR6MD00094R0",
+    "isin": "KR6MD00090J5",
     "redCondiTpcd": "2",
     "valatNtimesSeq": "2",
-    "midValatPayDt": "20291204",
-    "midValatBeginDt": "20291130",
-    "midValatExpryDt": "20291130",
-    "redCondiContent": "② ①을 만족하지 않으면서 만기평가일 기초자산중 어느 하나라도 각 최초기준가격의  50%미만인 경우",
+    "midValatPayDt": "20291015",
+    "midValatBeginDt": "20291010",
+    "midValatExpryDt": "20291010",
+    "redCondiContent": "② 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 45% 미만으로 하락한 적이 없는 경우",
+    "redFormulaContent": "액면금액 x 133%"
+   },
+   {
+    "isin": "KR6MD00090J5",
+    "redCondiTpcd": "2",
+    "valatNtimesSeq": "3",
+    "midValatPayDt": "20291015",
+    "midValatBeginDt": "20291010",
+    "midValatExpryDt": "20291010",
+    "redCondiContent": "③ 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 45%미만으로 하락한 적이 있는 경우",
     "redFormulaContent": "(만기평가가격 / 최초기준가격) x 액면금액"
    }
   ],
-  "count": 7
- },
- "getAssetXrcInfoN1": {
-  "sample_isin": "KR6MD00094R0",
-  "items": [
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "1",
-    "xrcStdSeq": "1",
-    "xrcStdRatio": "100",
-    "xrcStdprc": "6201.54"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "1",
-    "xrcStdSeq": "2",
-    "xrcStdRatio": "75",
-    "xrcStdprc": "4651.155"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "1",
-    "xrcStdSeq": "3",
-    "xrcStdRatio": "70",
-    "xrcStdprc": "4341.078"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "1",
-    "xrcStdSeq": "4",
-    "xrcStdRatio": "60",
-    "xrcStdprc": "3720.924"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "1",
-    "xrcStdSeq": "5",
-    "xrcStdRatio": "50",
-    "xrcStdprc": "3100.77"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "2",
-    "xrcStdSeq": "1",
-    "xrcStdRatio": "100",
-    "xrcStdprc": "7297.07"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "2",
-    "xrcStdSeq": "2",
-    "xrcStdRatio": "75",
-    "xrcStdprc": "5472.8025"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "2",
-    "xrcStdSeq": "3",
-    "xrcStdRatio": "70",
-    "xrcStdprc": "5107.949"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "2",
-    "xrcStdSeq": "4",
-    "xrcStdRatio": "60",
-    "xrcStdprc": "4378.242"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "2",
-    "xrcStdSeq": "5",
-    "xrcStdRatio": "50",
-    "xrcStdprc": "3648.535"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "3",
-    "xrcStdSeq": "1",
-    "xrcStdRatio": "100",
-    "xrcStdprc": "812.65"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "3",
-    "xrcStdSeq": "2",
-    "xrcStdRatio": "75",
-    "xrcStdprc": "609.4875"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "3",
-    "xrcStdSeq": "3",
-    "xrcStdRatio": "70",
-    "xrcStdprc": "568.855"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "3",
-    "xrcStdSeq": "4",
-    "xrcStdRatio": "60",
-    "xrcStdprc": "487.59"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "3",
-    "xrcStdSeq": "5",
-    "xrcStdRatio": "50",
-    "xrcStdprc": "406.325"
-   }
-  ],
-  "count": 15
- },
- "getAssetInfoN1": {
-  "sample_isin": "KR6MD00094R0",
-  "items": [
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "1",
-    "assetIsin": "KSD310000145",
-    "assetContent": "DOW JONES EURO STOXX 50 INDEX",
-    "xrcStdprc": "6201.54",
-    "xrcStopLolmtRatio": "0",
-    "xrcStopLolmtPrice": "0",
-    "xrcStopUplmtRatio": "0",
-    "xrcStopUplmtPrice": "0",
-    "bassetFirstValatTpcd": "1",
-    "bassetLastValatTpcd": "1",
-    "firstStdprcDecsnBeginDt": "20261204",
-    "firstStdprcDecsnExpryDt": "20261204",
-    "lastStdprcDecsnBeginDt": "20291130",
-    "lastStdprcDecsnExpryDt": "20291130",
-    "rvltSeverTpcd": "2"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "2",
-    "assetIsin": "KSD310000568",
-    "assetContent": "S&P 500 Index",
-    "xrcStdprc": "7297.07",
-    "xrcStopLolmtRatio": "0",
-    "xrcStopLolmtPrice": "0",
-    "xrcStopUplmtRatio": "0",
-    "xrcStopUplmtPrice": "0",
-    "bassetFirstValatTpcd": "1",
-    "bassetLastValatTpcd": "1",
-    "firstStdprcDecsnBeginDt": "20261204",
-    "firstStdprcDecsnExpryDt": "20261204",
-    "lastStdprcDecsnBeginDt": "20291130",
-    "lastStdprcDecsnExpryDt": "20291130",
-    "rvltSeverTpcd": "2"
-   },
-   {
-    "isin": "KR6MD00094R0",
-    "assetSeq": "3",
-    "assetIsin": "KSD101000028",
-    "assetContent": "코스피 200지수",
-    "xrcStdprc": "812.65",
-    "xrcStopLolmtRatio": "0",
-    "xrcStopLolmtPrice": "0",
-    "xrcStopUplmtRatio": "0",
-    "xrcStopUplmtPrice": "0",
-    "bassetFirstValatTpcd": "1",
-    "bassetLastValatTpcd": "1",
-    "firstStdprcDecsnBeginDt": "20261204",
-    "firstStdprcDecsnExpryDt": "20261204",
-    "lastStdprcDecsnBeginDt": "20291130",
-    "lastStdprcDecsnExpryDt": "20291130",
-    "rvltSeverTpcd": "2"
-   }
-  ],
-  "count": 3
+  "count": 8
  }
 }
