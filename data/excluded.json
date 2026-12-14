@@ -15990,5 +15990,45 @@
  "KR6MD0007SL1": {
   "reason": "redeemed:confirmed",
   "date": "2026-06-12"
+ },
+ "KR6MD00059X1": {
+  "reason": "matured",
+  "date": "2026-12-14"
+ },
+ "KR6MD0008DV0": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-13"
+ },
+ "KR6MD0007KT1": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-12"
+ },
+ "KR6MD0007SG1": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-03-17"
+ },
+ "KR6MD0008DZ1": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-13"
+ },
+ "KR6MD0008E91": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-13"
+ },
+ "KR6MD0008EG9": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-13"
+ },
+ "KR6MD0008EH7": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-13"
+ },
+ "KR6MD0008EM7": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-12"
+ },
+ "KR6MD0008SB0": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-11-13"
  }
 }

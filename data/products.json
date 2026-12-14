@@ -1,86 +1,4 @@
 {
- "KR6MD00059X1": {
-  "isin": "KR6MD00059X1",
-  "seq": 6837,
-  "type": "ELS",
-  "code": "35034",
-  "name": "미래에셋증권(ELS)35034",
-  "coupon": 7.4,
-  "ladder": [
-   90,
-   90,
-   85,
-   85,
-   80,
-   75
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2023-11-02",
-  "ref_date": "2023-11-02",
-  "evals": [
-   [
-    1,
-    "2024-04-26"
-   ],
-   [
-    2,
-    "2024-10-29"
-   ],
-   [
-    3,
-    "2025-04-28"
-   ],
-   [
-    4,
-    "2025-10-28"
-   ],
-   [
-    5,
-    "2026-04-27"
-   ],
-   [
-    6,
-    "2026-10-28"
-   ]
-  ],
-  "mat_eval": "2026-10-28",
-  "mat_pay": "2026-11-02",
-  "ki": {
-   "Nikkei225": 60.0,
-   "HSCEI": 60.0,
-   "S&P500": 60.0
-  },
-  "no_ki": false,
-  "assets": [
-   "Nikkei225",
-   "HSCEI",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 90% 이상일 경우 : 연 7.40%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 90% 이상일 경우 : 연 7.40%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 85% 이상일 경우 : 연 7.40%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 85% 이상일 경우 : 연 7.40%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 7.40%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 7.40%(3년 만기시 22.20%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최초기준가격평가일 익일로부터 2차 자동조기상환평가일(포함)까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 60% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 7.40%(3년 만기시 22.20%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최초기준가격평가일 익일로부터 2차 자동조기상환평가일(포함)까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 60% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD00059X1.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD00059X1",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 2,
-  "ksd": {
-   "fetched": "2026-11-27",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_red": {
-   "checked": "2026-12-08",
-   "date": null
-  },
-  "ksd_cond_attempts": 2
- },
  "KR6MD0005DT0": {
   "isin": "KR6MD0005DT0",
   "seq": 6977,
@@ -21932,86 +21850,6 @@
   },
   "ksd_cond_attempts": 2
  },
- "KR6MD0007KT1": {
-  "isin": "KR6MD0007KT1",
-  "seq": 9821,
-  "type": "ELS",
-  "code": "37219",
-  "name": "미래에셋증권(ELS)37219",
-  "coupon": 21.5,
-  "ladder": [
-   80,
-   80,
-   75,
-   75,
-   70,
-   70
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-11-06",
-  "ref_date": "2025-11-06",
-  "evals": [
-   [
-    1,
-    "2026-05-06"
-   ],
-   [
-    2,
-    "2026-11-06"
-   ],
-   [
-    3,
-    "2027-05-06"
-   ],
-   [
-    4,
-    "2027-11-08"
-   ],
-   [
-    5,
-    "2028-05-08"
-   ],
-   [
-    6,
-    "2028-11-06"
-   ]
-  ],
-  "mat_eval": "2028-11-06",
-  "mat_pay": "2028-11-09",
-  "ki": {
-   "팔란티어 테크": 30.0,
-   "테슬라": 30.0
-  },
-  "no_ki": false,
-  "assets": [
-   "팔란티어 테크",
-   "테슬라"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 21.50%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 21.50%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 21.50%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 21.50%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 21.50%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 21.50%(3년 만기시 64.50%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 30% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 21.50%(3년 만기시 64.50%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 30% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007KT1.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007KT1",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-13",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-08",
-   "date": "2026-11-12"
-  },
-  "ksd_cond_attempts": 2
- },
  "KR6MD0007LJ0": {
   "isin": "KR6MD0007LJ0",
   "seq": 9847,
@@ -23699,94 +23537,6 @@
   "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 20.00%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 20.00%(3년 만기시 60.00%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 25% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 20.00%(3년 만기시 60.00%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 25% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
   "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007SB2.pdf",
   "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007SB2",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-11",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 2
- },
- "KR6MD0007SG1": {
-  "isin": "KR6MD0007SG1",
-  "seq": 10096,
-  "type": "ELS",
-  "code": "37351",
-  "name": "미래에셋증권(ELS)37351",
-  "coupon": 17.8,
-  "ladder": [
-   85,
-   85,
-   80,
-   80,
-   80,
-   80,
-   80,
-   80
-  ],
-  "mat_years": 2.0,
-  "period_months": 3.0,
-  "issue_date": "2025-12-12",
-  "ref_date": "2025-12-12",
-  "evals": [
-   [
-    1,
-    "2026-03-12"
-   ],
-   [
-    2,
-    "2026-06-12"
-   ],
-   [
-    3,
-    "2026-09-11"
-   ],
-   [
-    4,
-    "2026-12-11"
-   ],
-   [
-    5,
-    "2027-03-12"
-   ],
-   [
-    6,
-    "2027-06-11"
-   ],
-   [
-    7,
-    "2027-09-10"
-   ],
-   [
-    8,
-    "2027-12-10"
-   ]
-  ],
-  "mat_eval": "2027-12-10",
-  "mat_pay": "2027-12-20",
-  "ki": {
-   "엔비디아": 35.0,
-   "테슬라": 35.0,
-   "메타": 35.0
-  },
-  "no_ki": false,
-  "assets": [
-   "엔비디아",
-   "테슬라",
-   "메타"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007SG1.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007SG1",
   "fetched": "2026-12-07",
   "parse_version": 6,
   "parse_attempts": 3,
@@ -41577,160 +41327,6 @@
   },
   "ksd_cond_attempts": 1
  },
- "KR6MD0008DV0": {
-  "isin": "KR6MD0008DV0",
-  "seq": 10867,
-  "type": "ELS",
-  "code": "36655",
-  "name": "미래에셋증권(ELS)36655",
-  "coupon": 6.7,
-  "ladder": [
-   75,
-   75,
-   75,
-   75,
-   70,
-   60
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2026-05-14",
-  "ref_date": "2026-05-14",
-  "evals": [
-   [
-    1,
-    "2026-11-11"
-   ],
-   [
-    2,
-    "2027-05-11"
-   ],
-   [
-    3,
-    "2027-11-10"
-   ],
-   [
-    4,
-    "2028-05-10"
-   ],
-   [
-    5,
-    "2028-11-10"
-   ]
-  ],
-  "mat_eval": "2028-11-10",
-  "mat_pay": "2029-05-14",
-  "ki": {},
-  "no_ki": false,
-  "assets": [
-   "Nikkei225",
-   "EuroStoxx50",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008DV0.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008DV0",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-02",
-   "basic": {
-    "isin": "KR6MD0008DV0",
-    "korSecnNm": "미래에셋증권36655(ELS)",
-    "issucoCustno": "680",
-    "issuCurCd": "KRW",
-    "secnKacd": "4101",
-    "recuWhcd": "11",
-    "firstIssuQty": "747000000",
-    "issuDt": "20260514",
-    "contDt": "20260514",
-    "xpirDt": "20290514",
-    "midredPossYn": "Y",
-    "redDt": "",
-    "derisecExerTpcd": "",
-    "prcpPrsvTpcd": "3",
-    "prcpPrsvRate": "0",
-    "colatSetupTpcd": "2",
-    "bassetCnt": "3",
-    "mmPayYn": "N"
-   },
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2026-11-11",
-     "eval_end": "2026-11-11",
-     "pay_date": "2026-11-13",
-     "barrier": 60.0,
-     "lizard": null,
-     "payout": 20.099999999999994,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우 / ① 모든 기초자산의 만기평가가격이 각 최초기준가격의 60% 이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2027-05-11",
-     "eval_end": "2027-05-11",
-     "pay_date": "2027-05-14",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 6.700000000000003,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우 / ② ①을 만족하지 않으면서 만기평가일 기초자산중 어느 하나라도 각 최초기준가격의  60%미만인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2027-11-10",
-     "eval_end": "2027-11-10",
-     "pay_date": "2027-11-12",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 10.049999999999997,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2028-05-10",
-     "eval_end": "2028-05-10",
-     "pay_date": "2028-05-12",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 13.400000000000006,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2028-11-10",
-     "eval_end": "2028-11-10",
-     "pay_date": "2028-11-14",
-     "barrier": 70.0,
-     "lizard": null,
-     "payout": 16.75,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 70%이상인 경우"
-    }
-   ],
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-07",
-   "date": "2026-11-13"
-  },
-  "ksd_cond_attempts": 2
- },
  "KR6MD0008DY4": {
   "isin": "KR6MD0008DY4",
   "seq": 10870,
@@ -41806,84 +41402,6 @@
   "ksd_red": {
    "checked": "2026-12-08",
    "date": null
-  },
-  "ksd_cond_attempts": 2
- },
- "KR6MD0008DZ1": {
-  "isin": "KR6MD0008DZ1",
-  "seq": 10871,
-  "type": "ELS",
-  "code": "37733",
-  "name": "미래에셋증권(ELS)37733",
-  "coupon": 10.6,
-  "ladder": [
-   85,
-   85,
-   80,
-   80,
-   75,
-   65
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2026-05-14",
-  "ref_date": "2026-05-14",
-  "evals": [
-   [
-    1,
-    "2026-11-10"
-   ],
-   [
-    2,
-    "2027-05-10"
-   ],
-   [
-    3,
-    "2027-11-09"
-   ],
-   [
-    4,
-    "2028-05-09"
-   ],
-   [
-    5,
-    "2028-11-09"
-   ],
-   [
-    6,
-    "2029-05-09"
-   ]
-  ],
-  "mat_eval": "2029-05-09",
-  "mat_pay": "2029-05-14",
-  "ki": {},
-  "no_ki": true,
-  "assets": [
-   "S&P500",
-   "HSCEI",
-   "NIKKEI225"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 85% 이상일 경우 : 연 10.60%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 85% 이상일 경우 : 연 10.60%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 10.60%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 10.60%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 10.60%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 65% 이상일 경우 : 연 10.60%(3년 만기시 31.80%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일에 모든 기초자산 중 어느 하나라도 각 최초기준가격의 65% 미만(종가기준)인 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008DZ1.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008DZ1",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-03",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-08",
-   "date": "2026-11-13"
   },
   "ksd_cond_attempts": 2
  },
@@ -42574,84 +42092,6 @@
   },
   "ksd_cond_attempts": 2
  },
- "KR6MD0008E91": {
-  "isin": "KR6MD0008E91",
-  "seq": 10881,
-  "type": "ELS",
-  "code": "37743",
-  "name": "미래에셋증권(ELS)37743",
-  "coupon": 9.5,
-  "ladder": [
-   80,
-   80,
-   80,
-   80,
-   75,
-   65
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2026-05-14",
-  "ref_date": "2026-05-14",
-  "evals": [
-   [
-    1,
-    "2026-11-10"
-   ],
-   [
-    2,
-    "2027-05-10"
-   ],
-   [
-    3,
-    "2027-11-09"
-   ],
-   [
-    4,
-    "2028-05-09"
-   ],
-   [
-    5,
-    "2028-11-09"
-   ],
-   [
-    6,
-    "2029-05-09"
-   ]
-  ],
-  "mat_eval": "2029-05-09",
-  "mat_pay": "2029-05-14",
-  "ki": {},
-  "no_ki": true,
-  "assets": [
-   "S&P500",
-   "HSCEI",
-   "NIKKEI225"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 9.50%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 9.50%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 9.50%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 9.50%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 9.50%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 65% 이상일 경우 : 연 9.50%(3년 만기시 28.50%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일에 모든 기초자산 중 어느 하나라도 각 최초기준가격의 65% 미만(종가기준)인 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008E91.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008E91",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-03",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-07",
-   "date": "2026-11-13"
-  },
-  "ksd_cond_attempts": 2
- },
  "KR6MD0008EA2": {
   "isin": "KR6MD0008EA2",
   "seq": 10882,
@@ -43173,258 +42613,6 @@
   "ksd_red": {
    "checked": "2026-12-07",
    "date": "2026-11-16"
-  },
-  "ksd_cond_attempts": 2
- },
- "KR6MD0008EG9": {
-  "isin": "KR6MD0008EG9",
-  "seq": 10888,
-  "type": "ELS",
-  "code": "37750",
-  "name": "미래에셋증권(ELS)37750",
-  "coupon": 22.1,
-  "ladder": [
-   80,
-   80,
-   75,
-   75,
-   70,
-   70
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2026-05-14",
-  "ref_date": "2026-05-14",
-  "evals": [
-   [
-    1,
-    "2026-11-10"
-   ],
-   [
-    2,
-    "2027-05-10"
-   ],
-   [
-    3,
-    "2027-11-09"
-   ],
-   [
-    4,
-    "2028-05-09"
-   ],
-   [
-    5,
-    "2028-11-09"
-   ],
-   [
-    6,
-    "2029-05-09"
-   ]
-  ],
-  "mat_eval": "2029-05-09",
-  "mat_pay": "2029-05-14",
-  "ki": {
-   "마이크론 테크놀로지": 20.0,
-   "테슬라": 20.0
-  },
-  "no_ki": false,
-  "assets": [
-   "마이크론 테크놀로지",
-   "테슬라"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 22.10%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 22.10%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 22.10%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 22.10%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 22.10%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 22.10%(3년 만기시 66.30%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 20% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 22.10%(3년 만기시 66.30%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 20% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008EG9.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008EG9",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-03",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-07",
-   "date": "2026-11-13"
-  },
-  "ksd_cond_attempts": 2
- },
- "KR6MD0008EH7": {
-  "isin": "KR6MD0008EH7",
-  "seq": 10889,
-  "type": "ELS",
-  "code": "37751",
-  "name": "미래에셋증권(ELS)37751",
-  "coupon": 23.5,
-  "ladder": [
-   75,
-   75,
-   75,
-   75,
-   70,
-   70
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2026-05-14",
-  "ref_date": "2026-05-14",
-  "evals": [
-   [
-    1,
-    "2026-11-10"
-   ],
-   [
-    2,
-    "2027-05-10"
-   ],
-   [
-    3,
-    "2027-11-09"
-   ],
-   [
-    4,
-    "2028-05-09"
-   ],
-   [
-    5,
-    "2028-11-09"
-   ],
-   [
-    6,
-    "2029-05-09"
-   ]
-  ],
-  "mat_eval": "2029-05-09",
-  "mat_pay": "2029-05-14",
-  "ki": {
-   "마이크론 테크놀로지": 25.0,
-   "테슬라": 25.0
-  },
-  "no_ki": false,
-  "assets": [
-   "마이크론 테크놀로지",
-   "테슬라"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 23.50%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 23.50%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 23.50%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 23.50%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 23.50%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 23.50%(3년 만기시 70.50%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 25% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 23.50%(3년 만기시 70.50%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 25% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008EH7.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008EH7",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-03",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-07",
-   "date": "2026-11-13"
-  },
-  "ksd_cond_attempts": 2
- },
- "KR6MD0008EM7": {
-  "isin": "KR6MD0008EM7",
-  "seq": 10894,
-  "type": "ELS",
-  "code": "37753",
-  "name": "미래에셋증권(ELS)37753",
-  "coupon": 20.0,
-  "ladder": [
-   85,
-   85,
-   80,
-   80,
-   80,
-   80,
-   80,
-   80
-  ],
-  "mat_years": 2.0,
-  "period_months": 3.0,
-  "issue_date": "2026-05-06",
-  "ref_date": "2026-05-06",
-  "evals": [
-   [
-    1,
-    "2026-08-06"
-   ],
-   [
-    2,
-    "2026-11-06"
-   ],
-   [
-    3,
-    "2027-02-05"
-   ],
-   [
-    4,
-    "2027-05-06"
-   ],
-   [
-    5,
-    "2027-08-06"
-   ],
-   [
-    6,
-    "2027-11-08"
-   ],
-   [
-    7,
-    "2028-02-07"
-   ],
-   [
-    8,
-    "2028-05-08"
-   ]
-  ],
-  "mat_eval": "2028-05-08",
-  "mat_pay": "2028-05-16",
-  "ki": {
-   "테슬라": 35.0,
-   "AMD": 35.0,
-   "메타": 35.0
-  },
-  "no_ki": false,
-  "assets": [
-   "테슬라",
-   "AMD",
-   "메타"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008EM7.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008EM7",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-03",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_red": {
-   "checked": "2026-12-08",
-   "date": "2026-11-12"
   },
   "ksd_cond_attempts": 2
  },
@@ -50575,7 +49763,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-14",
    "date": null
   }
  },
@@ -50655,7 +49843,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-14",
    "date": null
   }
  },
@@ -52879,7 +52067,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-14",
    "date": null
   }
  },
@@ -55595,7 +54783,11 @@
    "KOSPI200": 1291.32
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-14",
+   "date": null
+  }
  },
  "KR6MD0008KG6": {
   "isin": "KR6MD0008KG6",
@@ -71671,76 +70863,6 @@
   },
   "ksd_cond_attempts": 2
  },
- "KR6MD0008SB0": {
-  "isin": "KR6MD0008SB0",
-  "seq": 11387,
-  "type": "ELS",
-  "code": "38021",
-  "name": "미래에셋증권(ELS)38021",
-  "coupon": 50.0,
-  "ladder": [
-   70,
-   70,
-   70,
-   65
-  ],
-  "mat_years": 1.0,
-  "period_months": 3.0,
-  "issue_date": "2026-08-13",
-  "ref_date": "2026-08-13",
-  "evals": [
-   [
-    1,
-    "2026-11-10"
-   ],
-   [
-    2,
-    "2027-02-10"
-   ],
-   [
-    3,
-    "2027-05-07"
-   ],
-   [
-    4,
-    "2027-08-10"
-   ]
-  ],
-  "mat_eval": "2027-08-10",
-  "mat_pay": "2027-08-13",
-  "ki": {
-   "삼성전자": 40.0,
-   "SK하이닉스": 40.0
-  },
-  "no_ki": false,
-  "assets": [
-   "삼성전자",
-   "SK하이닉스"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 50.00%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 50.00%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 50.00%\n<만기상환>\n④ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 65% 이상일 경우 : 연 50.00%(1년 만기시 50.00%)\n⑤ 위 ④의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 40% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 50.00%(1년 만기시 50.00%)\n⑥ 위 ④의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 40% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008SB0.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008SB0",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-10-23",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": true,
-  "ksd_red": {
-   "checked": "2026-12-07",
-   "date": "2026-11-13"
-  },
-  "ksd_cond_attempts": 2
- },
  "KR6MD0008SC8": {
   "isin": "KR6MD0008SC8",
   "seq": 11388,
@@ -83603,7 +82725,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-14",
    "date": null
   }
  },
@@ -86101,7 +85223,11 @@
    "assets": null
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-14",
+   "date": null
+  }
  },
  "KR6MD0008YL7": {
   "isin": "KR6MD0008YL7",
@@ -91271,110 +90397,12 @@
   "fetched": "2026-12-07",
   "parse_version": 6,
   "parse_attempts": 2,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": true,
   "ksd": {
-   "fetched": "2026-12-11",
-   "basic": {
-    "isin": "KR6MD00090F3",
-    "korSecnNm": "미래에셋증권38170(ELS)",
-    "issucoCustno": "680",
-    "issuCurCd": "KRW",
-    "secnKacd": "4101",
-    "recuWhcd": "11",
-    "firstIssuQty": "5089000000",
-    "issuDt": "20261015",
-    "contDt": "20261015",
-    "xpirDt": "20291015",
-    "midredPossYn": "Y",
-    "redDt": "",
-    "derisecExerTpcd": "",
-    "prcpPrsvTpcd": "3",
-    "prcpPrsvRate": "0",
-    "colatSetupTpcd": "2",
-    "bassetCnt": "3",
-    "mmPayYn": "N"
-   },
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2027-04-12",
-     "eval_end": "2027-04-12",
-     "pay_date": "2027-04-15",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 4.799999999999997,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2027-10-12",
-     "eval_end": "2027-10-12",
-     "pay_date": "2027-10-15",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 9.599999999999994,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2028-04-10",
-     "eval_end": "2028-04-10",
-     "pay_date": "2028-04-14",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 14.400000000000006,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2028-10-10",
-     "eval_end": "2028-10-10",
-     "pay_date": "2028-10-13",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 19.200000000000003,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2029-04-10",
-     "eval_end": "2029-04-10",
-     "pay_date": "2029-04-13",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 24.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
-    },
-    {
-     "n": 6,
-     "eval_start": "2029-10-10",
-     "eval_end": "2029-10-10",
-     "pay_date": "2029-10-15",
-     "barrier": 70.0,
-     "lizard": null,
-     "payout": 28.80000000000001,
-     "lizard_payout": null,
-     "is_maturity": true,
-     "tpcd": "2",
-     "text": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 70% 이상인 경우 / ② 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 35% 미만으로 하락한 적이 없는 경우 / ③ 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 35%미만으로 하락한 적이 있는 경우"
-    }
-   ],
+   "fetched": "2026-12-14",
+   "basic": null,
+   "conds": null,
    "xrc": null,
    "assets": null
   },
@@ -91453,110 +90481,12 @@
   "fetched": "2026-12-07",
   "parse_version": 6,
   "parse_attempts": 2,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": true,
   "ksd": {
-   "fetched": "2026-12-11",
-   "basic": {
-    "isin": "KR6MD00090G1",
-    "korSecnNm": "미래에셋증권38171(ELS)",
-    "issucoCustno": "680",
-    "issuCurCd": "KRW",
-    "secnKacd": "4101",
-    "recuWhcd": "11",
-    "firstIssuQty": "3173000000",
-    "issuDt": "20261015",
-    "contDt": "20261015",
-    "xpirDt": "20291015",
-    "midredPossYn": "Y",
-    "redDt": "",
-    "derisecExerTpcd": "",
-    "prcpPrsvTpcd": "3",
-    "prcpPrsvRate": "0",
-    "colatSetupTpcd": "2",
-    "bassetCnt": "3",
-    "mmPayYn": "N"
-   },
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2027-04-12",
-     "eval_end": "2027-04-12",
-     "pay_date": "2027-04-15",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 5.200000000000003,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2027-10-12",
-     "eval_end": "2027-10-12",
-     "pay_date": "2027-10-15",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 10.400000000000006,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2028-04-10",
-     "eval_end": "2028-04-10",
-     "pay_date": "2028-04-14",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 15.599999999999994,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2028-10-10",
-     "eval_end": "2028-10-10",
-     "pay_date": "2028-10-13",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 20.799999999999997,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2029-04-10",
-     "eval_end": "2029-04-10",
-     "pay_date": "2029-04-13",
-     "barrier": 70.0,
-     "lizard": null,
-     "payout": 26.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 70%이상인 경우"
-    },
-    {
-     "n": 6,
-     "eval_start": "2029-10-10",
-     "eval_end": "2029-10-10",
-     "pay_date": "2029-10-15",
-     "barrier": 60.0,
-     "lizard": null,
-     "payout": 31.19999999999999,
-     "lizard_payout": null,
-     "is_maturity": true,
-     "tpcd": "2",
-     "text": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 60% 이상인 경우 / ② ①을 만족하지 않으면서 만기평가일 기초자산중 어느 하나라도 각 최초기준가격의  60%미만인 경우"
-    }
-   ],
+   "fetched": "2026-12-14",
+   "basic": null,
+   "conds": null,
    "xrc": null,
    "assets": null
   },
@@ -91639,110 +90569,12 @@
   "fetched": "2026-12-07",
   "parse_version": 6,
   "parse_attempts": 2,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": true,
   "ksd": {
-   "fetched": "2026-12-11",
-   "basic": {
-    "isin": "KR6MD00090H9",
-    "korSecnNm": "미래에셋증권38172(ELS)",
-    "issucoCustno": "680",
-    "issuCurCd": "KRW",
-    "secnKacd": "4101",
-    "recuWhcd": "11",
-    "firstIssuQty": "4846000000",
-    "issuDt": "20261015",
-    "contDt": "20261015",
-    "xpirDt": "20291015",
-    "midredPossYn": "Y",
-    "redDt": "",
-    "derisecExerTpcd": "",
-    "prcpPrsvTpcd": "3",
-    "prcpPrsvRate": "0",
-    "colatSetupTpcd": "2",
-    "bassetCnt": "3",
-    "mmPayYn": "N"
-   },
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2027-04-12",
-     "eval_end": "2027-04-12",
-     "pay_date": "2027-04-15",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 5.5,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2027-10-12",
-     "eval_end": "2027-10-12",
-     "pay_date": "2027-10-15",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 11.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2028-04-10",
-     "eval_end": "2028-04-10",
-     "pay_date": "2028-04-14",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 16.5,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2028-10-10",
-     "eval_end": "2028-10-10",
-     "pay_date": "2028-10-13",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 22.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2029-04-10",
-     "eval_end": "2029-04-10",
-     "pay_date": "2029-04-13",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 27.5,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
-    },
-    {
-     "n": 6,
-     "eval_start": "2029-10-10",
-     "eval_end": "2029-10-10",
-     "pay_date": "2029-10-15",
-     "barrier": 70.0,
-     "lizard": null,
-     "payout": 33.0,
-     "lizard_payout": null,
-     "is_maturity": true,
-     "tpcd": "2",
-     "text": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 70% 이상인 경우 / ② 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 40% 미만으로 하락한 적이 없는 경우 / ③ 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 40%미만으로 하락한 적이 있는 경우"
-    }
-   ],
+   "fetched": "2026-12-14",
+   "basic": null,
+   "conds": null,
    "xrc": null,
    "assets": null
   },
@@ -91821,110 +90653,12 @@
   "fetched": "2026-12-07",
   "parse_version": 6,
   "parse_attempts": 2,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": true,
   "ksd": {
-   "fetched": "2026-12-11",
-   "basic": {
-    "isin": "KR6MD00090J5",
-    "korSecnNm": "미래에셋증권38173(ELS)",
-    "issucoCustno": "680",
-    "issuCurCd": "KRW",
-    "secnKacd": "4101",
-    "recuWhcd": "11",
-    "firstIssuQty": "2825000000",
-    "issuDt": "20261015",
-    "contDt": "20261015",
-    "xpirDt": "20291015",
-    "midredPossYn": "Y",
-    "redDt": "",
-    "derisecExerTpcd": "",
-    "prcpPrsvTpcd": "3",
-    "prcpPrsvRate": "0",
-    "colatSetupTpcd": "2",
-    "bassetCnt": "1",
-    "mmPayYn": "N"
-   },
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2027-04-12",
-     "eval_end": "2027-04-12",
-     "pay_date": "2027-04-15",
-     "barrier": 90.0,
-     "lizard": null,
-     "payout": 5.5,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2027-10-12",
-     "eval_end": "2027-10-12",
-     "pay_date": "2027-10-15",
-     "barrier": 90.0,
-     "lizard": null,
-     "payout": 11.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2028-04-10",
-     "eval_end": "2028-04-10",
-     "pay_date": "2028-04-14",
-     "barrier": 90.0,
-     "lizard": null,
-     "payout": 16.5,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2028-10-10",
-     "eval_end": "2028-10-10",
-     "pay_date": "2028-10-13",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 22.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2029-04-10",
-     "eval_end": "2029-04-10",
-     "pay_date": "2029-04-13",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 27.5,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 6,
-     "eval_start": "2029-10-10",
-     "eval_end": "2029-10-10",
-     "pay_date": "2029-10-15",
-     "barrier": 70.0,
-     "lizard": null,
-     "payout": 33.0,
-     "lizard_payout": null,
-     "is_maturity": true,
-     "tpcd": "2",
-     "text": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 70% 이상인 경우 / ② 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 45% 미만으로 하락한 적이 없는 경우 / ③ 최초기준가격평가일(불포함)부터 만기평가일(포함)까지 종가 기준으로 45%미만으로 하락한 적이 있는 경우"
-    }
-   ],
+   "fetched": "2026-12-14",
+   "basic": null,
+   "conds": null,
    "xrc": null,
    "assets": null
   },

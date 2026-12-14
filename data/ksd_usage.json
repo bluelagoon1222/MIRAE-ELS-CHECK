@@ -1,9 +1,7 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "ops": {
-  "getErlyRedELSInfo": 11,
-  "getDerivCombiIsinInfoN1": 7,
-  "getRedCondiInfoN1": 21,
-  "getAssetXrcInfoN1": 23
+  "getErlyRedELSInfo": 7,
+  "getAssetXrcInfoN1": 4
  }
 }
