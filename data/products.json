@@ -22564,84 +22564,6 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2
  },
- "KR6MD0007R71": {
-  "isin": "KR6MD0007R71",
-  "seq": 10051,
-  "type": "ELS",
-  "code": "37325",
-  "name": "미래에셋증권(ELS)37325",
-  "coupon": 21.4,
-  "ladder": [
-   85,
-   85,
-   80,
-   80,
-   75,
-   70
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-12-19",
-  "ref_date": "2025-12-19",
-  "evals": [
-   [
-    1,
-    "2026-06-16"
-   ],
-   [
-    2,
-    "2026-12-15"
-   ],
-   [
-    3,
-    "2027-06-15"
-   ],
-   [
-    4,
-    "2027-12-14"
-   ],
-   [
-    5,
-    "2028-06-14"
-   ],
-   [
-    6,
-    "2028-12-14"
-   ]
-  ],
-  "mat_eval": "2028-12-14",
-  "mat_pay": "2028-12-19",
-  "ki": {
-   "KOSPI200": 45.0,
-   "S&P500": 45.0,
-   "SK하이닉스": 45.0
-  },
-  "no_ki": false,
-  "assets": [
-   "KOSPI200",
-   "S&P500",
-   "SK하이닉스"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 85% 이상일 경우 : 연 21.40%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 85% 이상일 경우 : 연 21.40%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 21.40%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 21.40%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 21.40%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 21.40%(3년 만기시 64.20%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 45% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 21.40%(3년 만기시 64.20%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 45% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007R71.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007R71",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-11",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 2
- },
  "KR6MD0007RA6": {
   "isin": "KR6MD0007RA6",
   "seq": 10054,
@@ -22716,83 +22638,11 @@
    "assets": null
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
- },
- "KR6MD0007RB4": {
-  "isin": "KR6MD0007RB4",
-  "seq": 10055,
-  "type": "ELS",
-  "code": "37329",
-  "name": "미래에셋증권(ELS)37329",
-  "coupon": 22.6,
-  "ladder": [
-   80,
-   80,
-   80,
-   80,
-   75,
-   75
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-12-19",
-  "ref_date": "2025-12-19",
-  "evals": [
-   [
-    1,
-    "2026-06-16"
-   ],
-   [
-    2,
-    "2026-12-15"
-   ],
-   [
-    3,
-    "2027-06-15"
-   ],
-   [
-    4,
-    "2027-12-14"
-   ],
-   [
-    5,
-    "2028-06-14"
-   ],
-   [
-    6,
-    "2028-12-14"
-   ]
-  ],
-  "mat_eval": "2028-12-14",
-  "mat_pay": "2028-12-19",
-  "ki": {
-   "테슬라": 30.0,
-   "AMD": 30.0
-  },
-  "no_ki": false,
-  "assets": [
-   "테슬라",
-   "AMD"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 22.60%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 22.60%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 22.60%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 80% 이상일 경우 : 연 22.60%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 22.60%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 22.60%(3년 만기시 67.80%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 30% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 22.60%(3년 만기시 67.80%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 30% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007RB4.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007RB4",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-11",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0007RS8": {
   "isin": "KR6MD0007RS8",
@@ -23537,84 +23387,6 @@
   "payoff": "수익구조\n<조기상환>\n① 모든 기초자산의 1번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n② 모든 기초자산의 2번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n③ 모든 기초자산의 3번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n④ 모든 기초자산의 4번째 자동조기상환평가일 종가가 각 최초기준가격의 75% 이상일 경우 : 연 20.00%\n⑤ 모든 기초자산의 5번째 자동조기상환평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 20.00%\n<만기상환>\n⑥ 모든 기초자산의 최종평가일 종가가 각 최초기준가격의 70% 이상일 경우 : 연 20.00%(3년 만기시 60.00%)\n⑦ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 25% 미만(종가기준)으로 하락한 적이 없는 경우 : 연 20.00%(3년 만기시 60.00%)\n⑧ 위 ⑥의 요건을 충족하지 못하였고, 최종평가일까지 모든 기초자산 중 어느 하나라도 각 최초기준가격의 25% 미만(종가기준)으로 하락한 적이 있는 경우 : 기준종목* 기준으로 {(만기평가가격 / 최초기준가격)-1} x 100%\n* 기준종목 : 모든 기초자산 중 [만기평가가격/최초기준가격]의 비율이 가장 낮은 기초자산\n* 만기평가가격 : 최종평가일의 종가(해당거래소 기준)\n* 최초기준가격 : 최초기준가격평가일 각 기초자산 종가(해당거래소 기준)",
   "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007SB2.pdf",
   "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007SB2",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-11-11",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 2
- },
- "KR6MD0007TF1": {
-  "isin": "KR6MD0007TF1",
-  "seq": 10131,
-  "type": "ELS",
-  "code": "37355",
-  "name": "미래에셋증권(ELS)37355",
-  "coupon": 6.51,
-  "ladder": [
-   95,
-   90,
-   85,
-   80,
-   75,
-   70
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-12-19",
-  "ref_date": "2025-12-19",
-  "evals": [
-   [
-    1,
-    "2026-06-16"
-   ],
-   [
-    2,
-    "2026-12-15"
-   ],
-   [
-    3,
-    "2027-06-15"
-   ],
-   [
-    4,
-    "2027-12-14"
-   ],
-   [
-    5,
-    "2028-06-14"
-   ],
-   [
-    6,
-    "2028-12-14"
-   ]
-  ],
-  "mat_eval": "2028-12-14",
-  "mat_pay": "2028-12-19",
-  "ki": {
-   "EuroStoxx50": 45.0,
-   "KOSPI200": 45.0,
-   "S&P500": 45.0
-  },
-  "no_ki": false,
-  "assets": [
-   "EuroStoxx50",
-   "KOSPI200",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007TF1.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007TF1",
   "fetched": "2026-12-07",
   "parse_version": 6,
   "parse_attempts": 3,
@@ -50507,7 +50279,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HL2": {
   "isin": "KR6MD0008HL2",
@@ -50594,7 +50370,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HM0": {
   "isin": "KR6MD0008HM0",
@@ -50699,7 +50479,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-10-08",
+   "checked": "2026-12-16",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -50776,7 +50556,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HP3": {
   "isin": "KR6MD0008HP3",
@@ -50854,7 +50638,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HQ1": {
   "isin": "KR6MD0008HQ1",
@@ -50932,7 +50720,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HR9": {
   "isin": "KR6MD0008HR9",
@@ -51041,7 +50833,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-10-08",
+   "checked": "2026-12-16",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -51120,7 +50912,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HT5": {
   "isin": "KR6MD0008HT5",
@@ -51196,7 +50992,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HV1": {
   "isin": "KR6MD0008HV1",
@@ -51272,7 +51072,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HW9": {
   "isin": "KR6MD0008HW9",
@@ -51353,7 +51157,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HX7": {
   "isin": "KR6MD0008HX7",
@@ -51440,7 +51248,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HY5": {
   "isin": "KR6MD0008HY5",
@@ -51518,7 +51330,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008HZ2": {
   "isin": "KR6MD0008HZ2",
@@ -51594,7 +51410,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008J05": {
   "isin": "KR6MD0008J05",
@@ -51675,7 +51495,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008J13": {
   "isin": "KR6MD0008J13",
@@ -51751,7 +51575,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008J21": {
   "isin": "KR6MD0008J21",
@@ -51827,7 +51655,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008J39": {
   "isin": "KR6MD0008J39",
@@ -51903,7 +51735,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008J47": {
   "isin": "KR6MD0008J47",
@@ -51984,7 +51820,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008J62": {
   "isin": "KR6MD0008J62",
@@ -56952,7 +56792,11 @@
    "assets": null
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-16",
+   "date": null
+  }
  },
  "KR6MD0008LD1": {
   "isin": "KR6MD0008LD1",

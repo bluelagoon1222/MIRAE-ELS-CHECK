@@ -16030,5 +16030,17 @@
  "KR6MD0008SB0": {
   "reason": "redeemed:confirmed",
   "date": "2026-11-13"
+ },
+ "KR6MD0007R71": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-06-19"
+ },
+ "KR6MD0007RB4": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-06-19"
+ },
+ "KR6MD0007TF1": {
+  "reason": "redeemed:confirmed",
+  "date": "2026-06-19"
  }
 }
