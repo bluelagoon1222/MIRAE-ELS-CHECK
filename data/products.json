@@ -7035,198 +7035,6 @@
    "date": null
   }
  },
- "KR6MD0006HT9": {
-  "isin": "KR6MD0006HT9",
-  "seq": 8417,
-  "type": "ELS",
-  "code": "36059",
-  "name": "미래에셋증권(ELS)36059",
-  "coupon": 6.81,
-  "ladder": [
-   90,
-   85,
-   85,
-   80,
-   75,
-   55
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2024-12-18",
-  "ref_date": "2024-12-18",
-  "evals": [
-   [
-    1,
-    "2025-06-18"
-   ],
-   [
-    2,
-    "2025-12-17"
-   ],
-   [
-    3,
-    "2026-06-17"
-   ],
-   [
-    4,
-    "2026-12-16"
-   ],
-   [
-    5,
-    "2027-06-16"
-   ]
-  ],
-  "mat_eval": "2027-06-16",
-  "mat_pay": null,
-  "ki": {},
-  "no_ki": false,
-  "assets": [
-   "EuroStoxx50",
-   "KOSPI200",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0006HT9.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0006HT9",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 4,
-  "ksd": {
-   "fetched": "2026-11-19",
-   "basic": null,
-   "conds": null,
-   "xrc": [
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 4967.95
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 4471.155
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 4222.7575
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 3974.36
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 3725.9625
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "6",
-     "ratio": 55.0,
-     "price": 2732.3725
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 6051.09
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 5445.981
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 5143.4265
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 4840.872
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 4538.3175
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "6",
-     "ratio": 55.0,
-     "price": 3328.0995
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 330.49
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 297.441
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 280.9165
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 264.392
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 247.8675
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "6",
-     "ratio": 55.0,
-     "price": 181.7695
-    }
-   ],
-   "assets": {
-    "1": {
-     "name": null,
-     "code": "KR6MD0006HT9"
-    },
-    "2": {
-     "name": null,
-     "code": "KR6MD0006HT9"
-    },
-    "3": {
-     "name": null,
-     "code": "KR6MD0006HT9"
-    }
-   }
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 2
- },
  "KR6MD0006LE3": {
   "isin": "KR6MD0006LE3",
   "seq": 8546,
@@ -12918,201 +12726,6 @@
     "3": {
      "name": null,
      "code": "KR6MD00076G0"
-    }
-   }
-  },
-  "ksd_ref": {
-   "KOSPI200": 417.76
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 2
- },
- "KR6MD00076S5": {
-  "isin": "KR6MD00076S5",
-  "seq": 9316,
-  "type": "ELS",
-  "code": "36243",
-  "name": "미래에셋증권(ELS)36243",
-  "coupon": 6.87,
-  "ladder": [
-   90,
-   85,
-   85,
-   80,
-   75,
-   50
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-06-18",
-  "ref_date": "2025-06-18",
-  "evals": [
-   [
-    1,
-    "2025-12-18"
-   ],
-   [
-    2,
-    "2026-06-18"
-   ],
-   [
-    3,
-    "2026-12-17"
-   ],
-   [
-    4,
-    "2027-06-17"
-   ],
-   [
-    5,
-    "2027-12-17"
-   ]
-  ],
-  "mat_eval": "2027-12-17",
-  "mat_pay": null,
-  "ki": {},
-  "no_ki": false,
-  "assets": [
-   "EuroStoxx50",
-   "KOSPI200",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD00076S5.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD00076S5",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 4,
-  "ksd": {
-   "fetched": "2026-11-16",
-   "basic": null,
-   "conds": null,
-   "xrc": [
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 5297.07
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 4767.363
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 4502.5095
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 4237.656
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 3972.8025
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "6",
-     "ratio": 50.0,
-     "price": 2648.535
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 6092.18
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 5482.962
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 5178.353
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 4873.744
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 4569.135
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "6",
-     "ratio": 50.0,
-     "price": 3046.09
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 417.76
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 375.984
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 355.096
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 334.208
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 313.32
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "6",
-     "ratio": 50.0,
-     "price": 208.88
-    }
-   ],
-   "assets": {
-    "1": {
-     "name": null,
-     "code": "KR6MD00076S5"
-    },
-    "2": {
-     "name": null,
-     "code": "KR6MD00076S5"
-    },
-    "3": {
-     "name": null,
-     "code": "KR6MD00076S5"
     }
    }
   },
@@ -23723,262 +23336,6 @@
   },
   "ksd_public": true,
   "ksd_cond_attempts": 2
- },
- "KR6MD0007VW2": {
-  "isin": "KR6MD0007VW2",
-  "seq": 10220,
-  "type": "ELS",
-  "code": "36561",
-  "name": "미래에셋증권(ELS)36561",
-  "coupon": 6.54,
-  "ladder": [
-   90,
-   85,
-   85,
-   80,
-   75,
-   45
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-12-17",
-  "ref_date": "2025-12-17",
-  "evals": [
-   [
-    1,
-    "2026-06-17"
-   ],
-   [
-    2,
-    "2026-12-17"
-   ],
-   [
-    3,
-    "2027-06-17"
-   ],
-   [
-    4,
-    "2027-12-17"
-   ],
-   [
-    5,
-    "2028-06-16"
-   ]
-  ],
-  "mat_eval": "2028-06-16",
-  "mat_pay": null,
-  "ki": {},
-  "no_ki": false,
-  "assets": [
-   "EuroStoxx50",
-   "KOSPI200",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007VW2.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007VW2",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 4,
-  "ksd": {
-   "fetched": "2026-10-02",
-   "basic": null,
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2026-06-17",
-     "eval_end": "2026-06-17",
-     "pay_date": "2026-06-19",
-     "barrier": 45.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우 / ① 모든 기초자산의 만기평가가격이 각 최초기준가격의 45% 이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2026-12-17",
-     "eval_end": "2026-12-17",
-     "pay_date": "2026-12-21",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우 / ② 모든 기초자산중 어느 하나라도 만기평가가격이 각 최초기준가격의  45%미만인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2027-06-17",
-     "eval_end": "2027-06-17",
-     "pay_date": "2027-06-21",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2027-12-17",
-     "eval_end": "2027-12-17",
-     "pay_date": "2027-12-21",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2028-06-16",
-     "eval_end": "2028-06-16",
-     "pay_date": "2028-06-20",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
-    }
-   ],
-   "xrc": [
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 5749.28
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 5174.352
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 4886.888
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 4599.424
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 4311.96
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "6",
-     "ratio": 45.0,
-     "price": 2587.176
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 6909.79
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 6218.811
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 5873.3215
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 5527.832
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 5182.3425
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "6",
-     "ratio": 45.0,
-     "price": 3109.4055
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 584.64
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "2",
-     "ratio": 90.0,
-     "price": 526.176
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "3",
-     "ratio": 85.0,
-     "price": 496.944
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "4",
-     "ratio": 80.0,
-     "price": 467.712
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "5",
-     "ratio": 75.0,
-     "price": 438.48
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "6",
-     "ratio": 45.0,
-     "price": 263.088
-    }
-   ],
-   "assets": {
-    "1": {
-     "name": null,
-     "code": "KR6MD0007VW2"
-    },
-    "2": {
-     "name": null,
-     "code": "KR6MD0007VW2"
-    },
-    "3": {
-     "name": null,
-     "code": "KR6MD0007VW2"
-    }
-   }
-  },
-  "ksd_ref": {
-   "KOSPI200": 584.64
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 1
  },
  "KR6MD0007WJ7": {
   "isin": "KR6MD0007WJ7",
@@ -47202,7 +46559,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "date": null
   }
  },
@@ -47481,7 +46838,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "date": null
   }
  },
@@ -54575,7 +53932,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "date": null
   }
  },
@@ -54799,7 +54156,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "date": null
   }
  },
@@ -112650,10 +112007,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -112728,10 +112085,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -112806,10 +112163,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -112880,10 +112237,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -112958,10 +112315,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113036,10 +112393,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113114,10 +112471,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113190,10 +112547,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113266,10 +112623,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113342,10 +112699,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113420,10 +112777,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113501,10 +112858,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113579,10 +112936,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113655,10 +113012,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113731,10 +113088,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113807,10 +113164,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113883,10 +113240,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113981,10 +113338,10 @@
   "fetched": "2026-12-17",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "basic": null,
    "conds": null,
    "xrc": null,
