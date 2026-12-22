@@ -1012,7 +1012,11 @@
    "assets": null
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD00061K4": {
   "isin": "KR6MD00061K4",
@@ -11534,7 +11538,11 @@
    "assets": null
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD00074J9": {
   "isin": "KR6MD00074J9",
@@ -46446,7 +46454,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -47579,7 +47587,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -47659,7 +47667,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -47744,7 +47752,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -47824,8 +47832,8 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-16",
-   "date": null
+   "checked": "2026-12-22",
+   "date": "2026-12-18"
   }
  },
  "KR6MD0008J21": {
@@ -47904,7 +47912,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -47984,7 +47992,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -48069,7 +48077,7 @@
   "ksd_public": true,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -49125,7 +49133,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008JS3": {
   "isin": "KR6MD0008JS3",
@@ -49230,7 +49242,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-10-01",
+   "checked": "2026-12-22",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -49338,7 +49350,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-10-01",
+   "checked": "2026-12-22",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -49415,7 +49427,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008JW5": {
   "isin": "KR6MD0008JW5",
@@ -49493,7 +49509,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008JX3": {
   "isin": "KR6MD0008JX3",
@@ -49567,7 +49587,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008JY1": {
   "isin": "KR6MD0008JY1",
@@ -49654,7 +49678,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008JZ8": {
   "isin": "KR6MD0008JZ8",
@@ -49732,7 +49760,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K02": {
   "isin": "KR6MD0008K02",
@@ -49808,7 +49840,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K10": {
   "isin": "KR6MD0008K10",
@@ -49884,7 +49920,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K28": {
   "isin": "KR6MD0008K28",
@@ -49960,7 +50000,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K36": {
   "isin": "KR6MD0008K36",
@@ -50038,7 +50082,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K44": {
   "isin": "KR6MD0008K44",
@@ -50112,7 +50160,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K51": {
   "isin": "KR6MD0008K51",
@@ -50221,7 +50273,7 @@
   },
   "ksd_public": true,
   "ksd_red": {
-   "checked": "2026-10-01",
+   "checked": "2026-12-22",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -50305,7 +50357,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K77": {
   "isin": "KR6MD0008K77",
@@ -50381,7 +50437,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K85": {
   "isin": "KR6MD0008K85",
@@ -50462,7 +50522,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008K93": {
   "isin": "KR6MD0008K93",
@@ -50538,7 +50602,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008KA9": {
   "isin": "KR6MD0008KA9",
@@ -50614,7 +50682,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-22",
+   "date": null
+  }
  },
  "KR6MD0008KD3": {
   "isin": "KR6MD0008KD3",
@@ -53041,7 +53113,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -53540,7 +53612,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -53764,7 +53836,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -54024,7 +54096,7 @@
   "ksd_public": false,
   "ksd_cond_attempts": 2,
   "ksd_red": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "date": null
   }
  },
@@ -112916,10 +112988,10 @@
   "fetched": "2026-12-21",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-21",
+   "fetched": "2026-12-22",
    "basic": null,
    "conds": null,
    "xrc": null,
