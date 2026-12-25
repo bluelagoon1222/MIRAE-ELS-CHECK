@@ -1,74 +1,74 @@
 {
- "generated": "2026-12-24 11:55",
- "elapsed_sec": 195.4,
- "cached_products": 941,
- "excluded": 4045,
- "redeemed_list": 2262,
+ "generated": "2026-12-25 11:46",
+ "elapsed_sec": 203.3,
+ "cached_products": 935,
+ "excluded": 4051,
+ "redeemed_list": 2268,
  "redeemed_source_ok": false,
- "hidden_estimated": 212,
+ "hidden_estimated": 206,
  "active": 729,
- "probes": 5,
- "new": 1,
+ "probes": 1,
+ "new": 0,
  "counts": {
-  "risk": 202,
-  "nodata": 37,
-  "defer": 200,
+  "risk": 200,
+  "nodata": 35,
+  "defer": 197,
   "redeemed_confirmed": 10,
-  "pass": 253,
+  "pass": 257,
   "noschedule": 1,
-  "redeemed": 6,
+  "redeemed": 8,
   "ki": 2,
+  "matured": 1,
   "pending": 18
  },
  "nodata_reasons": {
-  "CSI300": 35,
-  "팔란티어 테크": 2
+  "CSI300": 35
  },
  "prices": {
   "^STOXX50E": {
-   "rows": 1761,
+   "rows": 1762,
    "first": "2019-12-23",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "^KS200": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-02",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "^GSPC": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "^N225": {
    "rows": 1707,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-25",
+   "last": "2026-12-24"
   },
   "AMD": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "SBUX": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "PYPL": {
-   "rows": 1758,
-   "first": "2019-12-24",
-   "last": "2026-12-22"
+   "rows": 1759,
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "NVDA": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "005490.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-02",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "^HSCE": {
    "rows": 1723,
@@ -77,63 +77,63 @@
   },
   "INTC": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "005930.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-02",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "TSLA": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "000660.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-02",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "AVGO": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "000300.SS": {
    "rows": 1,
-   "first": "2026-12-24",
-   "last": "2026-12-24"
+   "first": "2026-12-25",
+   "last": "2026-12-25"
   },
   "META": {
-   "rows": 1758,
-   "first": "2019-12-24",
-   "last": "2026-12-22"
+   "rows": 1759,
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "PLTR": {
-   "rows": 1565,
+   "rows": 1567,
    "first": "2020-09-30",
-   "last": "2026-12-22"
+   "last": "2026-12-24"
   },
   "005380.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-02",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "LLY": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "MU": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   },
   "AMAT": {
    "rows": 1759,
-   "first": "2019-12-24",
-   "last": "2026-12-23"
+   "first": "2019-12-26",
+   "last": "2026-12-24"
   }
  },
  "parse_missing": {
@@ -142,100 +142,108 @@
   "evals": 0
  },
  "redeemed_debug": [
-  "[11:52:28] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
-  "[11:52:29] [redeemed] page1 rows=0 html_len=6043",
-  "[11:52:30] [redeemed] GET variant rows=0",
-  "[11:52:30] [redeemed] total redeemed entries found=0 ok=False"
+  "[11:42:48] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
+  "[11:42:49] [redeemed] page1 rows=0 html_len=6043",
+  "[11:42:50] [redeemed] GET variant rows=0",
+  "[11:42:50] [redeemed] total redeemed entries found=0 ok=False"
  ],
  "ksd": {
   "enabled": true,
-  "red_checked": 8,
-  "red_found": 1,
-  "cond_tried": 1,
-  "cond_filled": 1,
+  "red_checked": 18,
+  "red_found": 6,
+  "cond_tried": 0,
+  "cond_filled": 0,
   "cond_remaining": 0,
   "usage": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "ops": {
-    "getErlyRedELSInfo": 8,
-    "getDerivCombiIsinInfoN1": 1,
-    "getRedCondiInfoN1": 1,
-    "getAssetXrcInfoN1": 1,
-    "getAssetInfoN1": 1
+    "getErlyRedELSInfo": 18
    }
   },
-  "endpoint": "https://apis.data.go.kr/B552481/DerivesSvc"
+  "endpoint": "http://apis.data.go.kr/B552481/DerivesSvc"
  },
  "elt": {
   "enabled": true,
   "products": 27,
   "counts": {
-   "defer": 13,
+   "defer": 12,
    "redeemed": 3,
    "risk": 5,
-   "pass": 6
+   "pass": 7
   }
  },
  "ksd_log": [
-  "[11:54:58] [ksd] getErlyRedELSInfo KR6MD0007TQ8 resultCode=3 NODATA_ERROR",
-  "[11:54:59] [ksd] getErlyRedELSInfo KR6MD0007SB2 resultCode=3 NODATA_ERROR",
-  "[11:55:00] [ksd] getErlyRedELSInfo KR6MD0007S88 resultCode=3 NODATA_ERROR",
-  "[11:55:01] [ksd] getErlyRedELSInfo KR6MD0007S54 resultCode=3 NODATA_ERROR",
-  "[11:55:02] [ksd] getErlyRedELSInfo KR6MD0007S13 resultCode=3 NODATA_ERROR",
-  "[11:55:02] [ksd] getErlyRedELSInfo KR6MD0007S05 resultCode=3 NODATA_ERROR",
-  "[11:55:03] [ksd] getErlyRedELSInfo KR6MD0007RZ3 resultCode=3 NODATA_ERROR",
-  "[11:55:04] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
-  "[11:55:15] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "[11:55:25] [ksd] getDerivCombiIsinInfoN1 error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "[11:44:36] [ksd] getErlyRedELSInfo KR6MD0008ZK6 resultCode=3 NODATA_ERROR",
+  "[11:44:37] [ksd] getErlyRedELSInfo KR6MD0007TQ8 resultCode=3 NODATA_ERROR",
+  "[11:44:38] [ksd] getErlyRedELSInfo KR6MD0007SB2 resultCode=3 NODATA_ERROR",
+  "[11:44:39] [ksd] getErlyRedELSInfo KR6MD0007S88 resultCode=3 NODATA_ERROR",
+  "[11:44:40] [ksd] getErlyRedELSInfo KR6MD0007S54 resultCode=3 NODATA_ERROR",
+  "[11:44:41] [ksd] getErlyRedELSInfo KR6MD0007S13 resultCode=3 NODATA_ERROR",
+  "[11:44:42] [ksd] getErlyRedELSInfo KR6MD0007S05 resultCode=3 NODATA_ERROR",
+  "[11:44:43] [ksd] getErlyRedELSInfo KR6MD0007RZ3 resultCode=3 NODATA_ERROR",
+  "[11:44:54] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "[11:44:55] [ksd] endpoint resolved: http://apis.data.go.kr/B552481/DerivesSvc",
+  "[11:44:55] [ksd] getErlyRedELSInfo KR6MD0007RS8 resultCode=3 NODATA_ERROR",
+  "[11:44:56] [ksd] getErlyRedELSInfo KR6MD0008JQ7 resultCode=3 NODATA_ERROR",
+  "[11:45:00] [ksd] getErlyRedELSInfo KR6MD0008KA9 resultCode=3 NODATA_ERROR",
+  "[11:45:00] [ksd] getErlyRedELSInfo KR6MD0008K93 resultCode=3 NODATA_ERROR",
+  "[11:45:31] [ksd] getErlyRedELSInfo error at http://apis.data.go.kr/B552481/DerivesSvc: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /B552481/DerivesSvc/getErlyRedELSInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=10&resultType=json&isin=KR6MD0008K85 (Caused by ConnectTimeoutError(<HTTPConnection(host='apis.data.go.kr', port=80) at 0x7efedce38f10>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
+  "[11:46:01] [ksd] getDerivCombiIsinInfoN1 error at http://apis.data.go.kr/B552481/DerivesSvc: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /B552481/DerivesSvc/getDerivCombiIsinInfoN1?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=10&resultType=json&isin=KR6MD0008ME7 (Caused by ConnectTimeoutError(<HTTPConnection(host='apis.data.go.kr', port=80) at 0x7efedcee0610>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))"
  ],
  "price_debug": [
-  "[11:55:28] yahoo ^KS200: 1 rows 2026-12-24..2026-12-24",
-  "[11:55:29] fchart ok KPI200: 2000 rows, last 2026-12-24",
-  "[11:55:31] yahoo 005490.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:32] fchart ok 005490: 2000 rows, last 2026-12-24",
-  "[11:55:33] yahoo 005930.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:34] fchart ok 005930: 2000 rows, last 2026-12-24",
-  "[11:55:34] yahoo 000660.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:35] fchart ok 000660: 2000 rows, last 2026-12-24",
-  "[11:55:36] yahoo 005380.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:37] fchart ok 005380: 2000 rows, last 2026-12-24"
+  "[11:46:01] yahoo ^KS200: 1 rows 2026-12-24..2026-12-24",
+  "[11:46:02] fchart ok KPI200: 2000 rows, last 2026-12-24",
+  "[11:46:03] yahoo 005490.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:04] fchart ok 005490: 2000 rows, last 2026-12-24",
+  "[11:46:04] yahoo 005930.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:06] fchart ok 005930: 2000 rows, last 2026-12-24",
+  "[11:46:06] yahoo 000660.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:07] fchart ok 000660: 2000 rows, last 2026-12-24",
+  "[11:46:08] yahoo 005380.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:09] fchart ok 005380: 2000 rows, last 2026-12-24"
  ],
  "scan_cursor": 24775,
  "log": [
-  "[11:52:23] start: cached products=941 excluded=4044 FULL_SCAN=False MAX_PROBES=260",
-  "[11:52:28] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
-  "[11:52:29] [redeemed] page1 rows=0 html_len=6043",
-  "[11:52:30] [redeemed] GET variant rows=0",
-  "[11:52:30] [redeemed] total redeemed entries found=0 ok=False",
-  "[11:52:37] list endpoint candidates: ['/hks/hks4000/n02_1.do', '/hks/hks4000/n06.do', '/hks/hks4023/n01_1.do', '/hks/hks4023/p07.do', '/hks/hks4048/r05.do', '/hks/hks4049/v03_11.do', '/hks/hks4049/v03_21.do', '/hks/hks4049/v03_22.do', '/hks/hks4049/v03_32.do', '/hks/hks4049/v05_02.do', '/hks/hks4054/v03.do']",
-  "[11:54:02] recent scan: from=11847 max_known=11997 budget=195",
-  "[11:54:45] recent scan: new KR6MD0009646 ELS 36750",
-  "[11:54:49] network error in recent scan, stopping",
-  "[11:54:49] discovery: probes=5 new=1 total_products=942 cursor=24775",
-  "[11:54:57] re-parse: candidates=1 tried=1 fixed=0",
-  "[11:54:58] [ksd] getErlyRedELSInfo KR6MD0007TQ8 resultCode=3 NODATA_ERROR",
-  "[11:54:59] [ksd] getErlyRedELSInfo KR6MD0007SB2 resultCode=3 NODATA_ERROR",
-  "[11:55:00] [ksd] getErlyRedELSInfo KR6MD0007S88 resultCode=3 NODATA_ERROR",
-  "[11:55:01] [ksd] getErlyRedELSInfo KR6MD0007S54 resultCode=3 NODATA_ERROR",
-  "[11:55:02] [ksd] getErlyRedELSInfo KR6MD0007S13 resultCode=3 NODATA_ERROR",
-  "[11:55:02] [ksd] getErlyRedELSInfo KR6MD0007S05 resultCode=3 NODATA_ERROR",
-  "[11:55:03] [ksd] getErlyRedELSInfo KR6MD0007RZ3 resultCode=3 NODATA_ERROR",
-  "[11:55:04] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
-  "[11:55:15] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "[11:55:25] [ksd] getDerivCombiIsinInfoN1 error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "[11:55:25] ksd redemption check: early=365 maturity=10 checked=8 redeemed=1",
-  "[11:55:28] yahoo ^KS200: 1 rows 2026-12-24..2026-12-24",
-  "[11:55:29] fchart ok KPI200: 2000 rows, last 2026-12-24",
-  "[11:55:30] ksd condition fill: need=1 tried=1 filled=1",
-  "[11:55:30] active products: 942 (redeemed list entries=2262, source ok=False)",
-  "[11:55:31] yahoo 005490.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:32] fchart ok 005490: 2000 rows, last 2026-12-24",
-  "[11:55:33] yahoo 005930.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:34] fchart ok 005930: 2000 rows, last 2026-12-24",
-  "[11:55:34] yahoo 000660.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:35] fchart ok 000660: 2000 rows, last 2026-12-24",
-  "[11:55:36] yahoo 005380.KS: 1715 rows 2019-12-24..2026-12-24",
-  "[11:55:37] fchart ok 005380: 2000 rows, last 2026-12-24",
-  "[11:55:38] elt: 27 products, counts={'defer': 13, 'redeemed': 3, 'risk': 5, 'pass': 6}"
+  "[11:42:46] start: cached products=941 excluded=4045 FULL_SCAN=False MAX_PROBES=260",
+  "[11:42:48] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
+  "[11:42:49] [redeemed] page1 rows=0 html_len=6043",
+  "[11:42:50] [redeemed] GET variant rows=0",
+  "[11:42:50] [redeemed] total redeemed entries found=0 ok=False",
+  "[11:43:15] list page fail https://securities.miraeasset.com/hks/hks4023/n01.do: HTTPSConnectionPool(host='securities.miraeasset.com', port=443): Max retries exceeded with url: /hks/hks4023/n01.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='securities.miraeasset.com', port=443) at 0x7efedce4f610>, 'Connection to securities.miraeasset.com timed out. (connect timeout=25)'))",
+  "[11:43:41] list page fail https://securities.miraeasset.com/hks/hks4022/n02_2.do: HTTPSConnectionPool(host='securities.miraeasset.com', port=443): Max retries exceeded with url: /hks/hks4022/n02_2.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='securities.miraeasset.com', port=443) at 0x7efedce4e950>, 'Connection to securities.miraeasset.com timed out. (connect timeout=25)'))",
+  "[11:43:41] list endpoint candidates: []",
+  "[11:43:41] recent scan: from=11847 max_known=11997 budget=195",
+  "[11:44:35] network error in recent scan, stopping",
+  "[11:44:35] discovery: probes=1 new=0 total_products=941 cursor=24775",
+  "[11:44:36] [ksd] getErlyRedELSInfo KR6MD0008ZK6 resultCode=3 NODATA_ERROR",
+  "[11:44:37] [ksd] getErlyRedELSInfo KR6MD0007TQ8 resultCode=3 NODATA_ERROR",
+  "[11:44:38] [ksd] getErlyRedELSInfo KR6MD0007SB2 resultCode=3 NODATA_ERROR",
+  "[11:44:39] [ksd] getErlyRedELSInfo KR6MD0007S88 resultCode=3 NODATA_ERROR",
+  "[11:44:40] [ksd] getErlyRedELSInfo KR6MD0007S54 resultCode=3 NODATA_ERROR",
+  "[11:44:41] [ksd] getErlyRedELSInfo KR6MD0007S13 resultCode=3 NODATA_ERROR",
+  "[11:44:42] [ksd] getErlyRedELSInfo KR6MD0007S05 resultCode=3 NODATA_ERROR",
+  "[11:44:43] [ksd] getErlyRedELSInfo KR6MD0007RZ3 resultCode=3 NODATA_ERROR",
+  "[11:44:54] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "[11:44:55] [ksd] endpoint resolved: http://apis.data.go.kr/B552481/DerivesSvc",
+  "[11:44:55] [ksd] getErlyRedELSInfo KR6MD0007RS8 resultCode=3 NODATA_ERROR",
+  "[11:44:56] [ksd] getErlyRedELSInfo KR6MD0008JQ7 resultCode=3 NODATA_ERROR",
+  "[11:45:00] [ksd] getErlyRedELSInfo KR6MD0008KA9 resultCode=3 NODATA_ERROR",
+  "[11:45:00] [ksd] getErlyRedELSInfo KR6MD0008K93 resultCode=3 NODATA_ERROR",
+  "[11:45:31] [ksd] getErlyRedELSInfo error at http://apis.data.go.kr/B552481/DerivesSvc: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /B552481/DerivesSvc/getErlyRedELSInfo?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=10&resultType=json&isin=KR6MD0008K85 (Caused by ConnectTimeoutError(<HTTPConnection(host='apis.data.go.kr', port=80) at 0x7efedce38f10>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
+  "[11:46:01] [ksd] getDerivCombiIsinInfoN1 error at http://apis.data.go.kr/B552481/DerivesSvc: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /B552481/DerivesSvc/getDerivCombiIsinInfoN1?serviceKey=40a78a899906f2348a0066e4df951735d0c8f5200a686d9e54b77152bda3daa7&pageNo=1&numOfRows=10&resultType=json&isin=KR6MD0008ME7 (Caused by ConnectTimeoutError(<HTTPConnection(host='apis.data.go.kr', port=80) at 0x7efedcee0610>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
+  "[11:46:01] ksd redemption check: early=363 maturity=12 checked=18 redeemed=6",
+  "[11:46:01] ksd condition fill: need=0 tried=0 filled=0",
+  "[11:46:01] active products: 941 (redeemed list entries=2268, source ok=False)",
+  "[11:46:01] yahoo ^KS200: 1 rows 2026-12-24..2026-12-24",
+  "[11:46:02] fchart ok KPI200: 2000 rows, last 2026-12-24",
+  "[11:46:03] yahoo 005490.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:04] fchart ok 005490: 2000 rows, last 2026-12-24",
+  "[11:46:04] yahoo 005930.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:06] fchart ok 005930: 2000 rows, last 2026-12-24",
+  "[11:46:06] yahoo 000660.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:07] fchart ok 000660: 2000 rows, last 2026-12-24",
+  "[11:46:08] yahoo 005380.KS: 1715 rows 2019-12-24..2026-12-24",
+  "[11:46:09] fchart ok 005380: 2000 rows, last 2026-12-24",
+  "[11:46:10] elt: 27 products, counts={'defer': 12, 'redeemed': 3, 'risk': 5, 'pass': 7}"
  ]
 }
