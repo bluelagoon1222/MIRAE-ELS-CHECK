@@ -51467,7 +51467,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-29",
+   "date": null
+  }
  },
  "KR6MD0008L35": {
   "isin": "KR6MD0008L35",
@@ -51554,7 +51558,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-29",
+   "date": null
+  }
  },
  "KR6MD0008L68": {
   "isin": "KR6MD0008L68",
@@ -51630,7 +51638,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-29",
+   "date": null
+  }
  },
  "KR6MD0008L76": {
   "isin": "KR6MD0008L76",
@@ -51706,7 +51718,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-29",
+   "date": null
+  }
  },
  "KR6MD0008L84": {
   "isin": "KR6MD0008L84",
@@ -51782,7 +51798,11 @@
    "assets": null
   },
   "ksd_public": true,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-29",
+   "date": null
+  }
  },
  "KR6MD0008L92": {
   "isin": "KR6MD0008L92",
@@ -52907,98 +52927,6 @@
    "checked": "2026-12-22",
    "date": null
   }
- },
- "KR6MD0008LJ8": {
-  "isin": "KR6MD0008LJ8",
-  "seq": 11143,
-  "type": "ELS",
-  "code": "37883",
-  "name": "미래에셋증권(ELS)37883",
-  "coupon": 22.4,
-  "ladder": [
-   80,
-   80,
-   80,
-   80,
-   80,
-   80,
-   80,
-   80
-  ],
-  "mat_years": 2.0,
-  "period_months": 3.0,
-  "issue_date": "2026-06-25",
-  "ref_date": "2026-06-25",
-  "evals": [
-   [
-    1,
-    "2026-09-28"
-   ],
-   [
-    2,
-    "2026-12-28"
-   ],
-   [
-    3,
-    "2027-03-25"
-   ],
-   [
-    4,
-    "2027-06-25"
-   ],
-   [
-    5,
-    "2027-09-27"
-   ],
-   [
-    6,
-    "2027-12-28"
-   ],
-   [
-    7,
-    "2028-03-27"
-   ],
-   [
-    8,
-    "2028-06-26"
-   ]
-  ],
-  "mat_eval": "2028-06-26",
-  "mat_pay": "2028-07-05",
-  "ki": {
-   "테슬라": 35.0,
-   "AMD": 35.0,
-   "메타": 35.0
-  },
-  "no_ki": false,
-  "assets": [
-   "테슬라",
-   "AMD",
-   "메타"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0008LJ8.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0008LJ8",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 3,
-  "ksd": {
-   "fetched": "2026-10-29",
-   "basic": null,
-   "conds": null,
-   "xrc": null,
-   "assets": null
-  },
-  "ksd_public": false,
-  "ksd_red": {
-   "checked": "2026-10-01",
-   "date": null
-  },
-  "ksd_cond_attempts": 2
  },
  "KR6MD0008LQ3": {
   "isin": "KR6MD0008LQ3",
@@ -54247,7 +54175,7 @@
   },
   "ksd_public": false,
   "ksd_red": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -58564,7 +58492,7 @@
   },
   "ksd_public": false,
   "ksd_red": {
-   "checked": "2026-10-13",
+   "checked": "2026-12-29",
    "date": null
   },
   "ksd_cond_attempts": 2
@@ -112762,93 +112690,136 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 2,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
-   "conds": [
+   "conds": null,
+   "xrc": [
     {
-     "n": 1,
-     "eval_start": "2027-06-15",
-     "eval_end": "2027-06-15",
-     "pay_date": "2027-06-17",
-     "barrier": 90.0,
-     "lizard": null,
-     "payout": 0.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우"
+     "assetSeq": "1",
+     "xrcStdSeq": "1",
+     "ratio": 100.0,
+     "price": 6008.3
     },
     {
-     "n": 2,
-     "eval_start": "2027-12-15",
-     "eval_end": "2027-12-15",
-     "pay_date": "2027-12-17",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 0.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
+     "assetSeq": "1",
+     "xrcStdSeq": "2",
+     "ratio": 90.0,
+     "price": 5407.47
     },
     {
-     "n": 3,
-     "eval_start": "2028-06-15",
-     "eval_end": "2028-06-15",
-     "pay_date": "2028-06-19",
-     "barrier": 85.0,
-     "lizard": null,
-     "payout": 0.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 85%이상인 경우"
+     "assetSeq": "1",
+     "xrcStdSeq": "3",
+     "ratio": 85.0,
+     "price": 5107.055
     },
     {
-     "n": 4,
-     "eval_start": "2028-12-15",
-     "eval_end": "2028-12-15",
-     "pay_date": "2028-12-19",
-     "barrier": 80.0,
-     "lizard": null,
-     "payout": 0.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 80%이상인 경우"
+     "assetSeq": "1",
+     "xrcStdSeq": "4",
+     "ratio": 80.0,
+     "price": 4806.64
     },
     {
-     "n": 5,
-     "eval_start": "2029-06-15",
-     "eval_end": "2029-06-15",
-     "pay_date": "2029-06-19",
-     "barrier": 75.0,
-     "lizard": null,
-     "payout": 0.0,
-     "lizard_payout": null,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 75%이상인 경우"
+     "assetSeq": "1",
+     "xrcStdSeq": "5",
+     "ratio": 75.0,
+     "price": 4506.225
     },
     {
-     "n": 6,
-     "eval_start": "2029-12-14",
-     "eval_end": "2029-12-14",
-     "pay_date": "2029-12-18",
-     "barrier": 30.0,
-     "lizard": null,
-     "payout": 0.0,
-     "lizard_payout": null,
-     "is_maturity": true,
-     "tpcd": "2",
-     "text": "① 모든 기초자산의 만기평가가격이 각 최초기준가격의 30% 이상인 경우 / ② 모든 기초자산중 어느 하나라도 만기평가가격이 각 최초기준가격의  30%미만인 경우"
+     "assetSeq": "1",
+     "xrcStdSeq": "6",
+     "ratio": 30.0,
+     "price": 1802.49
+    },
+    {
+     "assetSeq": "2",
+     "xrcStdSeq": "1",
+     "ratio": 100.0,
+     "price": 6893.46
+    },
+    {
+     "assetSeq": "2",
+     "xrcStdSeq": "2",
+     "ratio": 90.0,
+     "price": 6204.114
+    },
+    {
+     "assetSeq": "2",
+     "xrcStdSeq": "3",
+     "ratio": 85.0,
+     "price": 5859.441
+    },
+    {
+     "assetSeq": "2",
+     "xrcStdSeq": "4",
+     "ratio": 80.0,
+     "price": 5514.768
+    },
+    {
+     "assetSeq": "2",
+     "xrcStdSeq": "5",
+     "ratio": 75.0,
+     "price": 5170.095
+    },
+    {
+     "assetSeq": "2",
+     "xrcStdSeq": "6",
+     "ratio": 30.0,
+     "price": 2068.038
+    },
+    {
+     "assetSeq": "3",
+     "xrcStdSeq": "1",
+     "ratio": 100.0,
+     "price": 765.87
+    },
+    {
+     "assetSeq": "3",
+     "xrcStdSeq": "2",
+     "ratio": 90.0,
+     "price": 689.283
+    },
+    {
+     "assetSeq": "3",
+     "xrcStdSeq": "3",
+     "ratio": 85.0,
+     "price": 650.9895
+    },
+    {
+     "assetSeq": "3",
+     "xrcStdSeq": "4",
+     "ratio": 80.0,
+     "price": 612.696
+    },
+    {
+     "assetSeq": "3",
+     "xrcStdSeq": "5",
+     "ratio": 75.0,
+     "price": 574.4025
+    },
+    {
+     "assetSeq": "3",
+     "xrcStdSeq": "6",
+     "ratio": 30.0,
+     "price": 229.761
     }
    ],
-   "xrc": null,
-   "assets": null
+   "assets": {
+    "1": {
+     "name": null,
+     "code": "KR6MD0009968"
+    },
+    "2": {
+     "name": null,
+     "code": "KR6MD0009968"
+    },
+    "3": {
+     "name": null,
+     "code": "KR6MD0009968"
+    }
+   }
   },
   "ksd_conds": true,
   "ksd_conds_v": 2,
@@ -112861,7 +112832,10 @@
    "6": 0.0
   },
   "issue_est": true,
-  "source": "web+ksd"
+  "source": "web+ksd",
+  "ksd_ref": {
+   "KOSPI200": 765.87
+  }
  },
  "KR6MD0009976": {
   "isin": "KR6MD0009976",
@@ -113221,10 +113195,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113295,10 +113269,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113373,10 +113347,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113447,10 +113421,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113521,10 +113495,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113597,10 +113571,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113675,10 +113649,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113753,10 +113727,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113829,10 +113803,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -113905,10 +113879,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114011,10 +113985,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114085,10 +114059,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114189,10 +114163,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114265,10 +114239,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114341,10 +114315,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114417,10 +114391,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114493,10 +114467,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
@@ -114569,10 +114543,10 @@
   "fetched": "2026-12-28",
   "parse_version": 6,
   "parse_attempts": 1,
-  "ksd_cond_attempts": 1,
+  "ksd_cond_attempts": 2,
   "ksd_public": false,
   "ksd": {
-   "fetched": "2026-12-28",
+   "fetched": "2026-12-29",
    "basic": null,
    "conds": null,
    "xrc": null,
