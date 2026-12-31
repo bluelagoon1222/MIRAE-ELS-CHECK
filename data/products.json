@@ -23218,226 +23218,6 @@
   "ksd_public": false,
   "ksd_cond_attempts": 1
  },
- "KR6MD0007YS4": {
-  "isin": "KR6MD0007YS4",
-  "seq": 10324,
-  "type": "ELS",
-  "code": "36575",
-  "name": "미래에셋증권(ELS)36575",
-  "coupon": 8.04,
-  "ladder": [
-   100,
-   100,
-   95,
-   95,
-   90,
-   55
-  ],
-  "mat_years": 3.0,
-  "period_months": 6.0,
-  "issue_date": "2025-12-28",
-  "ref_date": "2025-12-28",
-  "evals": [
-   [
-    1,
-    "2026-06-29"
-   ],
-   [
-    2,
-    "2026-12-30"
-   ],
-   [
-    3,
-    "2027-06-29"
-   ],
-   [
-    4,
-    "2027-12-30"
-   ],
-   [
-    5,
-    "2028-06-29"
-   ]
-  ],
-  "mat_eval": "2028-06-29",
-  "mat_pay": null,
-  "ki": {},
-  "no_ki": false,
-  "assets": [
-   "EuroStoxx50",
-   "KOSPI200",
-   "S&P500"
-  ],
-  "lizard": false,
-  "lizard_rules": [],
-  "monthly": false,
-  "principal_guard": false,
-  "payoff": "",
-  "pdf": "https://securities.miraeasset.com/public/hks4412/002/KR6MD0007YS4.pdf",
-  "url": "https://securities.miraeasset.com/hks/hks4023/p02.do?item_cd=KR6MD0007YS4",
-  "fetched": "2026-12-07",
-  "parse_version": 6,
-  "parse_attempts": 4,
-  "ksd": {
-   "fetched": "2026-10-02",
-   "basic": null,
-   "conds": [
-    {
-     "n": 1,
-     "eval_start": "2026-06-29",
-     "eval_end": "2026-06-29",
-     "pay_date": "2026-07-01",
-     "barrier": 55.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "모든 기초자산의 1차 자동조기상환 평가가격이 각 최초기준가격의 100%이상인 경우 / ① 모든 기초자산의 만기평가가격이 각 최초기준가격의 55% 이상인 경우"
-    },
-    {
-     "n": 2,
-     "eval_start": "2026-12-30",
-     "eval_end": "2026-12-30",
-     "pay_date": "2027-01-04",
-     "barrier": 100.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": true,
-     "tpcd": "1",
-     "text": "모든 기초자산의 2차 자동조기상환 평가가격이 각 최초기준가격의 100%이상인 경우 / ② 모든 기초자산중 어느 하나라도 만기평가가격이 각 최초기준가격의  55%미만인 경우"
-    },
-    {
-     "n": 3,
-     "eval_start": "2027-06-29",
-     "eval_end": "2027-06-29",
-     "pay_date": "2027-07-01",
-     "barrier": 95.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 3차 자동조기상환 평가가격이 각 최초기준가격의 95%이상인 경우"
-    },
-    {
-     "n": 4,
-     "eval_start": "2027-12-30",
-     "eval_end": "2027-12-30",
-     "pay_date": "2028-01-03",
-     "barrier": 95.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 4차 자동조기상환 평가가격이 각 최초기준가격의 95%이상인 경우"
-    },
-    {
-     "n": 5,
-     "eval_start": "2028-06-29",
-     "eval_end": "2028-06-29",
-     "pay_date": "2028-07-03",
-     "barrier": 90.0,
-     "lizard": null,
-     "payout": 0.0,
-     "is_maturity": false,
-     "tpcd": "1",
-     "text": "모든 기초자산의 5차 자동조기상환 평가가격이 각 최초기준가격의 90%이상인 경우"
-    }
-   ],
-   "xrc": [
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 5923.57
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "2",
-     "ratio": 95.0,
-     "price": 5627.3915
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "3",
-     "ratio": 90.0,
-     "price": 5331.213
-    },
-    {
-     "assetSeq": "1",
-     "xrcStdSeq": "4",
-     "ratio": 55.0,
-     "price": 3257.9635
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 6920.93
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "2",
-     "ratio": 95.0,
-     "price": 6574.8835
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "3",
-     "ratio": 90.0,
-     "price": 6228.837
-    },
-    {
-     "assetSeq": "2",
-     "xrcStdSeq": "4",
-     "ratio": 55.0,
-     "price": 3806.5115
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "1",
-     "ratio": 100.0,
-     "price": 664.48
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "2",
-     "ratio": 95.0,
-     "price": 631.256
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "3",
-     "ratio": 90.0,
-     "price": 598.032
-    },
-    {
-     "assetSeq": "3",
-     "xrcStdSeq": "4",
-     "ratio": 55.0,
-     "price": 365.464
-    }
-   ],
-   "assets": {
-    "1": {
-     "name": null,
-     "code": "KR6MD0007YS4"
-    },
-    "2": {
-     "name": null,
-     "code": "KR6MD0007YS4"
-    },
-    "3": {
-     "name": null,
-     "code": "KR6MD0007YS4"
-    }
-   }
-  },
-  "ksd_ref": {
-   "KOSPI200": 664.48
-  },
-  "ksd_public": false,
-  "ksd_cond_attempts": 1
- },
  "KR6MD0007Z55": {
   "isin": "KR6MD0007Z55",
   "seq": 10337,
@@ -56393,7 +56173,11 @@
    "KOSPI200": 1293.13
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-31",
+   "date": null
+  }
  },
  "KR6MD0008NZ0": {
   "isin": "KR6MD0008NZ0",
@@ -56613,7 +56397,11 @@
    "KOSPI200": 1293.13
   },
   "ksd_public": false,
-  "ksd_cond_attempts": 2
+  "ksd_cond_attempts": 2,
+  "ksd_red": {
+   "checked": "2026-12-31",
+   "date": null
+  }
  },
  "KR6MD0008P15": {
   "isin": "KR6MD0008P15",

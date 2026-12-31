@@ -1,12 +1,12 @@
 {
  "getErlyRedELSInfo": {
-  "sample_isin": "KR6MD00077N4",
+  "sample_isin": "KR6MD0007YS4",
   "items": [
    {
     "repSecnNm": "미래에셋증권",
-    "korSecnNm": "미래에셋증권36230(사모/ELS)",
+    "korSecnNm": "미래에셋증권36575(사모/ELS)",
     "secnTpcd": "ELS",
-    "redDt": "20260102"
+    "redDt": "20260701"
    }
   ],
   "count": 1

@@ -1,149 +1,139 @@
 {
- "generated": "2026-12-30 11:57",
- "elapsed_sec": 148.9,
- "cached_products": 954,
- "excluded": 4064,
- "redeemed_list": 2270,
+ "generated": "2026-12-31 11:59",
+ "elapsed_sec": 209.7,
+ "cached_products": 953,
+ "excluded": 4065,
+ "redeemed_list": 2271,
  "redeemed_source_ok": false,
- "hidden_estimated": 204,
+ "hidden_estimated": 203,
  "active": 750,
- "probes": 0,
+ "probes": 99,
  "new": 0,
  "counts": {
-  "risk": 220,
-  "nodata": 53,
-  "defer": 196,
+  "risk": 238,
+  "nodata": 35,
+  "defer": 189,
   "redeemed_confirmed": 9,
-  "pass": 241,
+  "pass": 246,
   "noschedule": 1,
-  "redeemed": 9,
+  "redeemed": 11,
   "ki": 2,
   "matured": 1,
   "pending": 18
  },
  "nodata_reasons": {
-  "CSI300": 35,
-  "KOSPI200": 8,
-  "S&P500": 6,
-  "Nikkei225": 5,
-  "EuroStoxx50": 5,
-  "SK하이닉스": 5,
-  "삼성전자": 4,
-  "마이크론 테크놀로지": 3,
-  "팔란티어 테크": 2,
-  "AMD": 2,
-  "테슬라": 1
+  "CSI300": 35
  },
  "prices": {
   "^STOXX50E": {
-   "rows": 1761,
+   "rows": 1762,
    "first": "2019-12-30",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "^KS200": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-07",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "^GSPC": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "^N225": {
-   "rows": 1707,
+   "rows": 1708,
    "first": "2019-12-30",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "AMD": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "SBUX": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "PYPL": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "NVDA": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "005490.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-07",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "^HSCE": {
    "rows": 1724,
-   "first": "2019-12-30",
-   "last": "2026-12-30"
+   "first": "2019-12-31",
+   "last": "2026-12-31"
   },
   "INTC": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "005930.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-07",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "TSLA": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "000660.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-07",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "AVGO": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "000300.SS": {
    "rows": 1,
-   "first": "2026-12-30",
-   "last": "2026-12-30"
+   "first": "2026-12-31",
+   "last": "2026-12-31"
   },
   "META": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "PLTR": {
-   "rows": 1569,
+   "rows": 1570,
    "first": "2020-09-30",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "005380.KS": {
-   "rows": 1999,
+   "rows": 2000,
    "first": "2018-11-07",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "LLY": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "MU": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   },
   "AMAT": {
    "rows": 1759,
-   "first": "2019-12-30",
-   "last": "2026-12-29"
+   "first": "2019-12-31",
+   "last": "2026-12-30"
   }
  },
  "parse_missing": {
@@ -152,22 +142,22 @@
   "evals": 0
  },
  "redeemed_debug": [
-  "[11:54:56] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
-  "[11:55:02] [redeemed] page1 rows=0 html_len=6043",
-  "[11:55:02] [redeemed] GET variant rows=0",
-  "[11:55:02] [redeemed] total redeemed entries found=0 ok=False"
+  "[11:56:02] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
+  "[11:56:03] [redeemed] page1 rows=0 html_len=6043",
+  "[11:56:04] [redeemed] GET variant rows=0",
+  "[11:56:04] [redeemed] total redeemed entries found=0 ok=False"
  ],
  "ksd": {
   "enabled": true,
-  "red_checked": 2,
+  "red_checked": 3,
   "red_found": 1,
   "cond_tried": 0,
   "cond_filled": 0,
   "cond_remaining": 0,
   "usage": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "ops": {
-    "getErlyRedELSInfo": 2
+    "getErlyRedELSInfo": 3
    }
   },
   "endpoint": "https://apis.data.go.kr/B552481/DerivesSvc"
@@ -176,57 +166,59 @@
   "enabled": true,
   "products": 27,
   "counts": {
-   "defer": 13,
+   "defer": 14,
    "redeemed": 3,
    "risk": 5,
-   "pass": 6
+   "pass": 5
   }
  },
  "ksd_log": [
-  "[11:56:41] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
-  "[11:56:52] [ksd] getErlyRedELSInfo KR6MD0008PN1 resultCode=3 NODATA_ERROR",
-  "[11:57:03] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "[11:57:13] [ksd] getDerivCombiIsinInfoN1 error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "[11:58:52] [ksd] getErlyRedELSInfo KR6MD0008NZ0 resultCode=3 NODATA_ERROR",
+  "[11:58:57] [ksd] getErlyRedELSInfo KR6MD0008NY3 resultCode=3 NODATA_ERROR",
+  "[11:58:58] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
+  "[11:59:09] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "[11:59:19] [ksd] getDerivCombiIsinInfoN1 error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  ],
  "price_debug": [
-  "[11:57:13] yahoo ^KS200: 1 rows 2026-12-30..2026-12-30",
-  "[11:57:15] fchart ok KPI200: 2000 rows, last 2026-12-30",
-  "[11:57:16] yahoo 005490.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:17] fchart ok 005490: 2000 rows, last 2026-12-30",
-  "[11:57:18] yahoo 005930.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:19] fchart ok 005930: 2000 rows, last 2026-12-30",
-  "[11:57:19] yahoo 000660.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:21] fchart ok 000660: 2000 rows, last 2026-12-30",
-  "[11:57:21] yahoo 005380.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:23] fchart ok 005380: 2000 rows, last 2026-12-30"
+  "[11:59:19] yahoo ^KS200: 1 rows 2026-12-30..2026-12-30",
+  "[11:59:21] fchart ok KPI200: 2000 rows, last 2026-12-30",
+  "[11:59:23] yahoo 005490.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:24] fchart ok 005490: 2000 rows, last 2026-12-30",
+  "[11:59:25] yahoo 005930.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:26] fchart ok 005930: 2000 rows, last 2026-12-30",
+  "[11:59:26] yahoo 000660.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:27] fchart ok 000660: 2000 rows, last 2026-12-30",
+  "[11:59:29] yahoo 005380.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:30] fchart ok 005380: 2000 rows, last 2026-12-30"
  ],
  "scan_cursor": 24775,
  "log": [
-  "[11:54:55] start: cached products=955 excluded=4063 FULL_SCAN=False MAX_PROBES=260",
-  "[11:54:56] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
-  "[11:55:02] [redeemed] page1 rows=0 html_len=6043",
-  "[11:55:02] [redeemed] GET variant rows=0",
-  "[11:55:02] [redeemed] total redeemed entries found=0 ok=False",
-  "[11:55:12] list endpoint candidates: ['/hks/hks4000/n02_1.do', '/hks/hks4000/n06.do', '/hks/hks4023/n01_1.do', '/hks/hks4023/p07.do', '/hks/hks4048/r05.do', '/hks/hks4049/v03_11.do', '/hks/hks4049/v03_21.do', '/hks/hks4049/v03_22.do', '/hks/hks4049/v03_32.do', '/hks/hks4049/v05_02.do', '/hks/hks4054/v03.do']",
-  "[11:56:40] recent scan: from=11878 max_known=12028 budget=195",
-  "[11:56:40] discovery: probes=0 new=0 total_products=955 cursor=24775",
-  "[11:56:41] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
-  "[11:56:52] [ksd] getErlyRedELSInfo KR6MD0008PN1 resultCode=3 NODATA_ERROR",
-  "[11:57:03] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "[11:57:13] [ksd] getDerivCombiIsinInfoN1 error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "[11:57:13] ksd redemption check: early=369 maturity=6 checked=2 redeemed=1",
-  "[11:57:13] ksd condition fill: need=0 tried=0 filled=0",
-  "[11:57:13] active products: 955 (redeemed list entries=2270, source ok=False)",
-  "[11:57:13] yahoo ^KS200: 1 rows 2026-12-30..2026-12-30",
-  "[11:57:15] fchart ok KPI200: 2000 rows, last 2026-12-30",
-  "[11:57:16] yahoo 005490.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:17] fchart ok 005490: 2000 rows, last 2026-12-30",
-  "[11:57:18] yahoo 005930.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:19] fchart ok 005930: 2000 rows, last 2026-12-30",
-  "[11:57:19] yahoo 000660.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:21] fchart ok 000660: 2000 rows, last 2026-12-30",
-  "[11:57:21] yahoo 005380.KS: 1715 rows 2019-12-30..2026-12-30",
-  "[11:57:23] fchart ok 005380: 2000 rows, last 2026-12-30",
-  "[11:57:24] elt: 27 products, counts={'defer': 13, 'redeemed': 3, 'risk': 5, 'pass': 6}"
+  "[11:56:01] start: cached products=954 excluded=4064 FULL_SCAN=False MAX_PROBES=260",
+  "[11:56:02] [redeemed] form action=/cnts/derivcombi/selectDerivELSDLSRedIssues.do fields=[] issuer=None=None date_fields=[]",
+  "[11:56:03] [redeemed] page1 rows=0 html_len=6043",
+  "[11:56:04] [redeemed] GET variant rows=0",
+  "[11:56:04] [redeemed] total redeemed entries found=0 ok=False",
+  "[11:56:14] list endpoint candidates: ['/hks/hks4000/n02_1.do', '/hks/hks4000/n06.do', '/hks/hks4023/n01_1.do', '/hks/hks4023/p07.do', '/hks/hks4048/r05.do', '/hks/hks4049/v03_11.do', '/hks/hks4049/v03_21.do', '/hks/hks4049/v03_22.do', '/hks/hks4049/v03_32.do', '/hks/hks4049/v05_02.do', '/hks/hks4054/v03.do']",
+  "[11:57:42] recent scan: from=11878 max_known=12028 budget=195",
+  "[11:58:41] discovery: probes=99 new=0 total_products=954 cursor=24775",
+  "[11:58:52] [ksd] getErlyRedELSInfo KR6MD0008NZ0 resultCode=3 NODATA_ERROR",
+  "[11:58:57] [ksd] getErlyRedELSInfo KR6MD0008NY3 resultCode=3 NODATA_ERROR",
+  "[11:58:58] [ksd] endpoint resolved: https://apis.data.go.kr/B552481/DerivesSvc",
+  "[11:59:09] [ksd] getErlyRedELSInfo error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "[11:59:19] [ksd] getDerivCombiIsinInfoN1 error at https://apis.data.go.kr/B552481/DerivesSvc: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "[11:59:19] ksd redemption check: early=366 maturity=10 checked=3 redeemed=1",
+  "[11:59:19] ksd condition fill: need=0 tried=0 filled=0",
+  "[11:59:19] active products: 954 (redeemed list entries=2271, source ok=False)",
+  "[11:59:19] yahoo ^KS200: 1 rows 2026-12-30..2026-12-30",
+  "[11:59:21] fchart ok KPI200: 2000 rows, last 2026-12-30",
+  "[11:59:23] yahoo 005490.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:24] fchart ok 005490: 2000 rows, last 2026-12-30",
+  "[11:59:25] yahoo 005930.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:26] fchart ok 005930: 2000 rows, last 2026-12-30",
+  "[11:59:26] yahoo 000660.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:27] fchart ok 000660: 2000 rows, last 2026-12-30",
+  "[11:59:29] yahoo 005380.KS: 1715 rows 2019-12-30..2026-12-30",
+  "[11:59:30] fchart ok 005380: 2000 rows, last 2026-12-30",
+  "[11:59:31] elt: 27 products, counts={'defer': 14, 'redeemed': 3, 'risk': 5, 'pass': 5}"
  ]
 }
